@@ -72,7 +72,6 @@ Returns a `store` resource.
 ### `GET` example request
 
 ```json
-
 curl -G -H "Accept: application/json" \
     --url "http://localhost:3000/stores/st_102"
 ```
