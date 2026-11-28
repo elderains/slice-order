@@ -130,5 +130,5 @@ curl -X PUT http://localhost:3000/stores/st_104 \
 | HTTP status value | Description |
 | ------------- | ----------- |
 | 200 | **Success**: requested data returned successfully |
-| 404 | **Error**: specified user record not found |
+| 400 | **Error:** Bad request |
 | ECONNREFUSED | Service is offline. Start, or restart the service and try again. |

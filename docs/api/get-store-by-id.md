@@ -19,7 +19,7 @@ prerequisites:
 related_pages: 
     - docs/store
     - docs/get-stores
-examples: []
+examples: DELETE /stores/{id}
 test:
     test_apps:
         - json-server@0.17.4
@@ -65,7 +65,7 @@ None.
 
 ## Response Body
 
-Returns a `store` resource.
+Returns a specific `store` resource.
 
 ## Examples
 
