@@ -144,8 +144,7 @@
         "close": "22:00"
       },
       "timezone": "America/Los_Angeles",
-      "open_now": true,
-      "state": "WA"
+      "open_now": true
     }
   ],
   "menus": [
