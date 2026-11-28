@@ -64,12 +64,12 @@
     },
     {
       "id": "st_104",
-      "name": "SliceOrder Bellevue",
+      "name": "SliceOrder SeaTac",
       "address": {
-        "line1": "10400 NE 4th St",
-        "city": "Bellevue",
+        "line1": "17801 International Blvd",
+        "city": "SeaTac",
         "state": "WA",
-        "zip": "98004"
+        "zip": "98158"
       },
       "order_types": [
         "pickup",
@@ -127,7 +127,7 @@
     },
     {
       "id": "st_107",
-      "name": "SliceOrder Downtown",
+      "name": "SliceOrder Downtown II",
       "address": {
         "line1": "999 3rd Ave",
         "city": "Seattle",
@@ -140,11 +140,12 @@
       ],
       "delivery_fee": 2,
       "hours": {
-        "open": "10:00",
-        "close": "18:00"
+        "open": "09:00",
+        "close": "22:00"
       },
       "timezone": "America/Los_Angeles",
-      "open_now": true
+      "open_now": true,
+      "state": "WA"
     }
   ],
   "menus": [
