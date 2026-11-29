@@ -19,7 +19,7 @@ prerequisites:
 related_pages: 
     - docs/store
     - docs/get-stores
-examples: DELETE /stores/{id}
+examples: GET /stores/{id}
 test:
     test_apps:
         - json-server@0.17.4
