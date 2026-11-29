@@ -19,7 +19,7 @@ prerequisites:
 related_pages: []
 examples: []
 api_endpoints: 
-    - POST /users
+    - POST /stores
 version: "v1.0"
 last_updated: "2026-11-19"
 # vale  on
@@ -155,6 +155,6 @@ at the end of the command.
 own **server url** where noted in the command.
 
 ***
-[**Tutorials**](tutorials.md) |
-[**API Reference**](../../docs/index.md#api-reference-docs)
+[**Tutorials**](/docs/tutorials/tutorials.md) |
+[**API Reference**](/docs/index.md#api-reference-docs)
 | Copyright &copy; elderains

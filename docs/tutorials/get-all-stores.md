@@ -19,13 +19,13 @@ prerequisites:
 related_pages: []
 examples: []
 api_endpoints: 
-    - POST /users
+    - GET /stores
 version: "v1.0"
 last_updated: "2026-11-19"
 # vale  on
 # markdownlint-enable
 ---
-# Tutorial - Get a Store
+# Tutorial - Get All Stores
 
 <!-- vale Google.Acronyms = off -->
 SliceOrder is a REST API for pizza franchises
@@ -48,7 +48,7 @@ a delivery order.
 
 ## Prerequisites
 
-Make sure you've completed the [Quickstart guide](../../docs/quickstart.md)
+Make sure you've completed the [Quickstart guide](/docs/quickstart.md)
 topic on the development system you'll use for this tutorial.
 
 ## Step 1: Get the list of stores
@@ -56,7 +56,7 @@ topic on the development system you'll use for this tutorial.
 1. Make sure your local service is running, or start it by using this command, if it's not.
 
     ```shell
-    cd <your-github-workspace>/to-do-service/api
+    cd <your-github-workspace>/slice-order/api
     json-server -w pizzaSlicedb.json
     ```
 
@@ -128,9 +128,9 @@ If you got stuck, refer to the **Troubleshooting** section below.
 
 ### Related topics
 
-- [**Add your first store >**](../tutorials/enroll-a-new-user.md)
+- [**Add your first store >**](/docs/tutorials/add-a-store.md)
 
-- [**Edit store details >**](../tutorials/add-a-new-task.md)
+- [**Edit store details >**](/docs/tutorials/edit-a-store)
 
 ## Troubleshooting
 
@@ -138,6 +138,6 @@ If you got stuck, refer to the **Troubleshooting** section below.
 the command correctly, and didn't misspell "stores".
 
 ***
-[**Tutorials**](tutorials.md) |
-[**API Reference**](../../docs/index.md#api-reference-docs)
+[**Tutorials**](/docs/tutorials/tutorials.md) |
+[**API Reference**](/docs/index.md#api-reference-docs)
 | Copyright &copy; elderains
