@@ -53,7 +53,10 @@ topic on the development system you'll use for this tutorial.
 of your choice and edit or replace the values with
 correct ones for your new store.
 
-For a description of each property, see the [`stores` reference](../api/store.md).
+For a description of each property, see the [`stores` reference](../api/store.md). Make sure you give the new `store` a unique `id`.
+A new store will have a unique name and address.
+Order types, delivery fee, open/close hours, etc.
+may differ from store to store.
 
 ```json
      "id": "st_101",
@@ -82,7 +85,7 @@ For a description of each property, see the [`stores` reference](../api/store.md
 1. Make sure your local service is running, or start it by using this command, if it's not.
 
     ```shell
-    cd <your-github-workspace>/to-do-service/api
+    cd <your-github-workspace>/slice-order/api
     json-server -w pizzaSlicedb.json
     ```
 
@@ -134,7 +137,7 @@ Cool &mdash; you added a new `store` by
 sending a `POST` request.
 
 In the future, if you'd like to make changes to a
-store, see the **[Edit a store tutorial](edit-store.md)**.
+store, see the **[Edit a store tutorial](edit-store.md)** *(coming soon)*.
 
 If you encountered an error, refer to the
 **Troubleshooting** section below.
