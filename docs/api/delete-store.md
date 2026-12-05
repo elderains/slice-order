@@ -17,8 +17,8 @@ importance: 8
 prerequisites: 
     - /docs/quickstart
 related_pages: 
-    - docs/store
-    - docs/get-stores
+    - api/store
+    - api/get-stores
 examples: []
 test:
     test_apps:
@@ -30,7 +30,7 @@ test:
 api_endpoints: 
     - /stores
 version: "v1.0"
-last_updated: "2026-11-28"
+last_updated: "2026-12-04"
 # vale  on
 # markdownlint-enable
 ---

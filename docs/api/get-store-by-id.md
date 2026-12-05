@@ -17,6 +17,8 @@ importance: 8
 prerequisites: 
     - /docs/quickstart
 related_pages: 
+    - api/store
+    - api/get-stores
     - docs/store
     - docs/get-stores
 examples: GET /stores/{id}
@@ -30,16 +32,15 @@ test:
 api_endpoints: 
     - /stores
 version: "v1.0"
-last_updated: "2026-11-21"
+last_updated: "2026-12-04"
 # vale  on
 # markdownlint-enable
 ---
 
 # Get store by ID
 
-Returns an array of of `store` objects that contains
-only the store requested by the `id` parameter,
-if it exists.
+Returns the `store` resource requested
+by the `id` parameter, if it exists.
 
 Base endpoint:
 
@@ -101,6 +102,10 @@ curl -G -H "Accept: application/json" \
     "open_now": true
   }
 ```
+
+## Returns
+
+Returns a specific `store` resource based on `id`.
 
 ## Response status
 

@@ -17,9 +17,9 @@ importance: 8
 prerequisites: 
     - /docs/quickstart
 related_pages: 
-    - docs/store
-    - docs/get-stores
-    - docs/edit-store
+    - api/store
+    - api/get-stores
+    - api/edit-store
 examples: []
 test:
     test_apps:
@@ -101,7 +101,7 @@ curl -X PUT http://localhost:3000/stores/st_104 \
 
 ## Response example
 
-```bash
+```json
 {
   "id": "st_104",
   "name": "SliceOrder SeaTac",
