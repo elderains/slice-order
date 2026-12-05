@@ -40,9 +40,6 @@ last_updated: "2026-11-19"
 Welcome to SliceOrder, a cloud-hosted order management tool for
 your pizza business.
 
-[**Start a Tutorial**](/docs/tutorials/tutorials.md) |
-[**API Reference**](index.md#api-reference-documentation)
-
 ### Keep track of your orders
 
 Manage incoming orders and maintain a log of past orders to
@@ -169,10 +166,9 @@ is likely:
 If you see the list of stores from the service, you're ready
 to start using SliceOrder:
 
-**[Look up a store >](/tutorials/get-store.md)**
+[**Start a Tutorial**](/tutorials/tutorials.md) |
+[**API Reference**](index.md#api-reference-documentation)
 
 ***
 
-[**Tutorials**](/docs/tutorials/tutorials.md) |
-[**API Reference**](/docs/index.md#api-reference-docs)
-| Copyright &copy; elderains
+Copyright &copy; elderains
