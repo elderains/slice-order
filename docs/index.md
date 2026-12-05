@@ -58,7 +58,8 @@ Learn how to do common tasks with SliceOrder.
 First, complete the [Quickstart guide](quickstart.md).
 You only have to do this one time per development system.
 
-After your system is ready, head to the [Tutorials](/docs/tutorials/tutorials.md) to learn more.
+After your system is ready, head to the
+[Tutorials](/tutorials/tutorials.md) to learn more.
 
 ## API Reference Documentation
 

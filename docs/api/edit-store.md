@@ -31,7 +31,7 @@ test:
 api_endpoints: 
     - /stores
 version: "v1.0"
-last_updated: "2026-12-04"
+last_updated: "2026-12-05"
 # vale  on
 # markdownlint-enable
 ---
@@ -104,7 +104,7 @@ curl -X PATCH http://localhost:3000/stores/st_107 \
 
 ## Returns
 
-Returns the edited `order` resource if the update succeeded.
+Returns the edited `store` resource if the update succeeded.
 
 ## Response status
 

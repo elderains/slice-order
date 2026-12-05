@@ -44,7 +44,7 @@ additional SliceOrder establishments.
 
 ## Prerequisites
 
-Make sure you've completed the [Quickstart guide](/docs/quickstart.md)
+Make sure you've completed the [Quickstart guide](../quickstart.md)
 topic on the development system you'll use for this tutorial.
 
 ## Step 1: Input your store's properties
@@ -53,7 +53,7 @@ topic on the development system you'll use for this tutorial.
 of your choice and edit or replace the values with
 correct ones for your new store.
 
-For a description of each property, see the [`store` reference](/docs/api/store.md). Make sure you give the new `store` a unique `id`.
+For a description of each property, see the [`store` reference](../api/store.md). Make sure you give the new `store` a unique `id`.
 A new store will have a unique name and address.
 Order types, delivery fee, open/close hours, etc.
 may differ from store to store.
