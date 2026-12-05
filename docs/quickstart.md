@@ -40,8 +40,8 @@ last_updated: "2026-11-19"
 Welcome to SliceOrder, a cloud-hosted order management tool for
 your pizza business.
 
-[**Start a Tutorial**](/tutorials/index.md) |
-[**API Reference**](../api/index.md)
+[**Start a Tutorial**](/docs/tutorials/tutorials.md) |
+[**API Reference**](/docs/index.md#api-reference-docs)
 
 ### Keep track of your orders
 
@@ -71,7 +71,7 @@ To complete the tutorials in this section, you need the following:
 
 * Background in REST API functionality.
 * A [GitHub account](https://github.com).
-* A fork of this repo.
+* A fork of the `slice-order` repo: [https://github.com/elderains/slice-order/](https://github.com/elderains/slice-order/)
 * A current copy of the database (`api/pizzSlicedb.json`,
 obtained when you forked this repo).
 * Version 0.17.4 of [json-server](https://www.npmjs.com/package/json-server/v/0.17.4).
@@ -179,6 +179,6 @@ to start using SliceOrder:
 
 ***
 
-[**Tutorials**](/tutorials/index.md) |
-[**API Reference**](../api/index.md)
+[**Tutorials**](/docs/tutorials/tutorials.md) |
+[**API Reference**](/docs/index.md#api-reference-docs)
 | Copyright &copy; elderains

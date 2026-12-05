@@ -19,6 +19,8 @@ prerequisites:
 related_pages: 
     - api/store
     - api/get-stores
+    - docs/store
+    - docs/get-stores
 examples: GET /stores/{id}
 test:
     test_apps:
@@ -58,12 +60,19 @@ Base endpoint:
 | ------ | ----- | -------- |
 | `Accept` | `application/json` | No |
 
+## Request body
+
+None.
+
+## Response Body
+
+Returns a specific `store` resource.
+
 ## Examples
 
 ### `GET` example request
 
 ```json
-
 curl -G -H "Accept: application/json" \
     --url "http://localhost:3000/stores/st_102"
 ```
