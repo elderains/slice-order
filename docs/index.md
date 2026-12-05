@@ -48,7 +48,7 @@ Wondering where to begin? [Look up a store using the SliceOrder Quickstart guide
 Looking for more information? Learn more here:
 
 * [Quickstart guide](quickstart.md)
-* [Tutorials](/docs/tutorials/tutorials.md)
+* [Tutorials](/tutorials/tutorials.md)
 * [API Reference](#api-reference-documentation)
 
 ## Tutorials
