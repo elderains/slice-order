@@ -41,7 +41,7 @@ Welcome to SliceOrder, a cloud-hosted order management tool for
 your pizza business.
 
 [**Start a Tutorial**](/docs/tutorials/tutorials.md) |
-[**API Reference**](/docs/index.md#api-reference-docs)
+[**API Reference**](index.md#api-reference-documentation)
 
 ### Keep track of your orders
 
@@ -103,62 +103,56 @@ To test your development system:
 2. Make a test call to the service.
 
     ```shell
-    curl http://localhost:3000/orders
+    curl http://localhost:3000/stores
     ```
 
-3. If the service is running correctly, you should see a list of orders from the app,
+3. If the service is running correctly, you should see a list of stores in the app,
     such as in this example.
 
-    ```json
-     {
-      "id": "ord_8f3a21",
-      "order_id": "ord_8f3a21",
-      "status": "received",
-      "store_id": "st_104",
-      "type": "delivery",
-      "items": [
-        {
-          "sku": "margherita",
-          "size": "large",
-          "qty": 1,
-          "toppings": [],
-          "line_total": 12.5
-        }
-      ],
-      "subtotal": 12.5,
-      "delivery_fee": 2.0,
-      "total": 14.5,
-      "eta_minutes": 35,
-      "scheduled_for": null,
-      "created_at": "2026-11-10T19:42:10Z"
+```json
+{
+    "id": "st_101",
+    "name": "SliceOrder Capitol Hill",
+    "address": {
+      "line1": "1420 E Pine St",
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "98122"
     },
-    {
-      "id": "ord_2c7d90",
-      "order_id": "ord_2c7d90",
-      "status": "preparing",
-      "store_id": "st_102",
-      "type": "pickup",
-      "items": [
-        {
-          "sku": "build_your_own",
-          "size": "medium",
-          "qty": 2,
-          "toppings": [
-            "mushrooms",
-            "extra_cheese"
-          ],
-          "line_total": 25.5
-        }
-      ],
-      "subtotal": 25.5,
-      "delivery_fee": 0.0,
-      "total": 25.5,
-      "eta_minutes": 20,
-      "scheduled_for": null,
-      "created_at": "2026-11-10T19:15:30Z"
-     },
-        ...
-    ```
+    "order_types": [
+      "pickup",
+      "delivery"
+    ],
+    "delivery_fee": 2,
+    "hours": {
+      "open": "11:00",
+      "close": "22:00"
+    },
+    "timezone": "America/Los_Angeles",
+    "open_now": true
+  },
+  {
+    "id": "st_102",
+    "name": "SliceOrder Ballard",
+    "address": {
+      "line1": "5300 Ballard Ave NW",
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "98107"
+    },
+    "order_types": [
+      "pickup",
+      "delivery"
+    ],
+    "delivery_fee": 2,
+    "hours": {
+      "open": "11:00",
+      "close": "22:00"
+    },
+    "timezone": "America/Los_Angeles",
+    "open_now": true
+  }
+  ```
 
 ### Troubleshooting
 
@@ -172,7 +166,7 @@ is likely:
 
 ### Success
 
-If you see the list of orders from the service, you're ready
+If you see the list of stores from the service, you're ready
 to start using SliceOrder:
 
 **[Look up a store >](/tutorials/get-store.md)**

@@ -21,7 +21,7 @@ examples: []
 api_endpoints: 
     - GET /stores
 version: "v1.0"
-last_updated: "2026-11-19"
+last_updated: "2026-12-05"
 # vale  on
 # markdownlint-enable
 ---
@@ -122,15 +122,15 @@ associated properties, like address, order type, etc.:
 Nice &mdash; you retrieved a list of `stores`.
 
 In the future, if you'd like to request the information
-for a *specific* store, try the **[Get store by ID tutorial](get-store-by-id.md)**.
+for a *specific* store, try the **[Get store by ID tutorial](get-store-by-id-tutorial.md)**.
 
 If you got stuck, refer to the **Troubleshooting** section below.
 
 ### Related topics
 
-- [**Add your first store >**](/docs/tutorials/add-a-store.md)
+- [**Add your first store >**](/docs/tutorials/add-a-store-tutorial.md)
 
-- [**Edit store details >**](/docs/tutorials/edit-a-store)
+- [**Edit store details >**](/docs/tutorials/edit-a-store-tutorial.md)
 
 ## Troubleshooting
 
@@ -138,6 +138,6 @@ If you got stuck, refer to the **Troubleshooting** section below.
 the command correctly, and didn't misspell "stores".
 
 ***
-[**Tutorials**](/docs/tutorials/tutorials.md) |
-[**API Reference**](/docs/index.md#api-reference-docs)
+[**Tutorials**](tutorials.md) |
+[**API Reference**](../index.md#api-reference-docs)
 | Copyright &copy; elderains

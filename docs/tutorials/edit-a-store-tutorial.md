@@ -48,7 +48,7 @@ topic on the development system you'll use for this tutorial.
 
 1. Before you attempt the request for the store info
 you need to have the ID number if you don't already.
-To get an ID number, see the [Get all stores tutorial](get-all-stores.md).
+To get an ID number, see the [Get all stores tutorial](get-all-stores-tutorial.md).
 
 2. Update an existing `store` resource by specifying
 the store's `id` and providing a new property value.
@@ -111,7 +111,7 @@ If you got stuck, refer to the **Troubleshooting** section below.
 
 ### Related topics
 
-- [**Add your first store >**](/docs/tutorials/add-a-store.md)
+- [**Add your first store >**](add-a-store-tutorial.md)
 
 - [**`Store` API reference >**](/docs/api/store.md)
 
@@ -128,6 +128,6 @@ correct ID number, as you may have entered one that doesn't
 exist.
 
 ***
-[**Tutorials**](/docs/tutorials/tutorials.md) |
-[**API Reference**](/docs/index.md#api-reference-docs)
+[**Tutorials**](tutorials.md) |
+[**API Reference**](../index.md#api-reference-docs)
 | Copyright &copy; elderains
