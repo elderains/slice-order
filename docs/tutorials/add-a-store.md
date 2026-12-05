@@ -21,7 +21,7 @@ examples: []
 api_endpoints: 
     - POST /stores
 version: "v1.0"
-last_updated: "2026-11-19"
+last_updated: "2026-12-04"
 # vale  on
 # markdownlint-enable
 ---
@@ -44,7 +44,7 @@ additional SliceOrder establishments.
 
 ## Prerequisites
 
-Make sure you've completed the [Quickstart guide](../../docs/quickstart.md)
+Make sure you've completed the [Quickstart guide](/docs/quickstart.md)
 topic on the development system you'll use for this tutorial.
 
 ## Step 1: Input your store's properties
@@ -53,7 +53,7 @@ topic on the development system you'll use for this tutorial.
 of your choice and edit or replace the values with
 correct ones for your new store.
 
-For a description of each property, see the [`stores` reference](../api/store.md). Make sure you give the new `store` a unique `id`.
+For a description of each property, see the [`store` reference](../api/store.md). Make sure you give the new `store` a unique `id`.
 A new store will have a unique name and address.
 Order types, delivery fee, open/close hours, etc.
 may differ from store to store.
@@ -137,14 +137,14 @@ Cool &mdash; you added a new `store` by
 sending a `POST` request.
 
 In the future, if you'd like to make changes to a
-store, see the **[Edit a store tutorial](edit-store.md)** *(coming soon)*.
+store, see the **[Edit a store tutorial](edit-a-store.md)**.
 
 If you encountered an error, refer to the
 **Troubleshooting** section below.
 
-### Related topics
+### Related tutorials
 
-- [**Get a list of all stores >**](../tutorials/get-all-stores.md)
+- [**Get a list of all stores >**](get-all-stores.md)
 
 ## Troubleshooting
 
@@ -155,6 +155,6 @@ at the end of the command.
 own **server url** where noted in the command.
 
 ***
-[**Tutorials**](/docs/tutorials/tutorials.md) |
-[**API Reference**](/docs/index.md#api-reference-docs)
+[**Tutorials**](tutorials.md) |
+[**API Reference**](../index.md#api-reference-docs)
 | Copyright &copy; elderains

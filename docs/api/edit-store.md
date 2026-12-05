@@ -17,9 +17,9 @@ importance: 8
 prerequisites: 
     - /docs/quickstart
 related_pages: 
-    - docs/store
-    - docs/get-stores
-    - docs/overwrite-store
+    - api/store
+    - api/get-stores
+    - api/overwrite-store
 examples: []
 test:
     test_apps:
@@ -31,7 +31,7 @@ test:
 api_endpoints: 
     - /stores
 version: "v1.0"
-last_updated: "2026-11-28"
+last_updated: "2026-12-04"
 # vale  on
 # markdownlint-enable
 ---
@@ -44,17 +44,14 @@ last_updated: "2026-11-28"
 <!-- vale Google.Parens = NO -->
 <!-- vale Google.Acronyms = NO -->
 
-Returns an edited array of store data reflecting
-changes to the properties specified in the `PATCH`
-request for the store specified with the `id`.
-
 Endpoint:
 
 ```shell
 {server_url}/stores/{id}
 ```
 
-Contains information about `store` resource for the API.
+Updates the `store` resource referenced by `id` by
+resetting values of specified properties.
 
 There must be an existing `store` in the service.
 
@@ -80,7 +77,7 @@ curl -X PATCH http://localhost:3000/stores/st_107 \
 
 ## Response example
 
-```bash
+```json
 {
   "id": "st_107",
   "name": "SliceOrder Downtown II",
@@ -104,6 +101,10 @@ curl -X PATCH http://localhost:3000/stores/st_107 \
   "state": "WA"
 }
 ```
+
+## Returns
+
+Returns the edited `order` resource if the update succeeded.
 
 ## Response status
 
