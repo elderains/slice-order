@@ -15,9 +15,7 @@ ai_relevance: high
 importance: 9
 prerequisites: []
 related_pages: 
-    - /quickstart 
-    - /api/index
-    - /tutorials/get-store
+    - /quickstart
 examples: []
 api_endpoints: []
 version: "v1.0"
@@ -43,15 +41,15 @@ Features include:
 
 ## Get started
 
-Wondering where to begin? [Look up a menu using our SliceOrder quickstart guide](/quickstart.md) to see how easy it is to use!
+Wondering where to begin? [Look up a store using our SliceOrder quickstart guide](/quickstart.md) to see how easy it is to use!
 
 ## Documentation
 
 Looking for more information? Learn more here:
 
 * [Quickstart guide](quickstart.md)
-* [Tutorials](/tutorials/index.md)
-* [API Reference](../api/index.md)
+* [Tutorials](/docs/tutorials/tutorials.md)
+* [API Reference](#api-reference-docs)
 
 ## Tutorials
 
@@ -60,15 +58,15 @@ Learn how to do common tasks with SliceOrder.
 First, complete the [quickstart guide](quickstart.md).
 You only have to do this one time per development system.
 
-After your system is ready, head to the [Tutorials](/tutorials/index.md) to learn more.
+After your system is ready, head to the [Tutorials](../docs/tutorials/tutorials.md) to learn more.
 
 ## API reference docs
 
-The API reference docs refer to a `{base_url}` when they
-refer to the URL of a resource. The `{base_url}` value depends
+The API reference docs refer to a `{server_url}` when they
+refer to the URL of a resource. The `{server_url}` value depends
 on the installation of the service.
 
-When run locally for testing, the `{base_url}` is
+When run locally for testing, the `{server_url}` is
 generally `http://localhost:3000`.
 
 SliceOrder includes five primary resources:

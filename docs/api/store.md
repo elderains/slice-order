@@ -17,13 +17,13 @@ importance: 8
 prerequisites: 
     - /docs/quickstart
 related_pages: 
-    - /docs/get-stores
-    - /docs/add-store
+    - /api/get-stores
+    - /api/add-store
 examples: []
 api_endpoints: 
     - /stores
 version: "v1.0"
-last_updated: "2026-11-21"
+last_updated: "2026-12-04"
 # vale  on
 # markdownlint-enable
 ---
@@ -44,7 +44,7 @@ information about stores in the pizza business.
 Before you can create a `menu` or `order` resource in the service,
 you must create a `store` resource to assign to the `menu` or `order`.
 
-Learn more about the [menus](#store-resource) *(coming soon)* and [orders](#store-resource) *(coming soon)* resources.
+Learn more about the [menus](#store-resource) *(coming soon)* and [order](order.md) resources.
 
 ## Resource properties
 

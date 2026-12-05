@@ -36,7 +36,7 @@ last_updated: "2026-11-21"
 
 # Get all stores
 
-Returns an array of `store` objects that contains
+Returns an array of `store` resources that contains
 all stores within the API.
 
 Base endpoint:
@@ -55,62 +55,11 @@ None.
 | ------ | ----- | -------- |
 | `Accept` | `application/json` | No |
 
-## Request body
-
-None.
-
-## Response Body
-
-```json
-   {
-    "id": "st_101",
-    "name": "SliceOrder Capitol Hill",
-    "address": {
-      "line1": "1420 E Pine St",
-      "city": "Seattle",
-      "state": "WA",
-      "zip": "98122"
-    },
-    "order_types": [
-      "pickup",
-      "delivery"
-    ],
-    "delivery_fee": 2,
-    "hours": {
-      "open": "11:00",
-      "close": "22:00"
-    },
-    "timezone": "America/Los_Angeles",
-    "open_now": true
-  },
-  {
-    "id": "st_102",
-    "name": "SliceOrder Ballard",
-    "address": {
-      "line1": "5300 Ballard Ave NW",
-      "city": "Seattle",
-      "state": "WA",
-      "zip": "98107"
-    },
-    "order_types": [
-      "pickup",
-      "delivery"
-    ],
-    "delivery_fee": 2,
-    "hours": {
-      "open": "11:00",
-      "close": "22:00"
-    },
-    "timezone": "America/Los_Angeles",
-    "open_now": true
-  }
-```
-
 ## Examples
 
 ### `GET` example request
 
-```json
+```bash
 curl -G -H "Accept: application/json" \
     --url "http://localhost:3000/stores"
 ```
@@ -161,6 +110,10 @@ curl -G -H "Accept: application/json" \
     "open_now": true
   }
 ```
+
+## Returns
+
+Returns all `store` resources.
 
 ## Response status
 

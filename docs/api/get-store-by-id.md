@@ -17,9 +17,15 @@ importance: 8
 prerequisites: 
     - /docs/quickstart
 related_pages: 
+<<<<<<< Updated upstream
     - docs/store
     - docs/get-stores
 examples: []
+=======
+    - api/store
+    - api/get-stores
+examples: GET /stores/{id}
+>>>>>>> Stashed changes
 test:
     test_apps:
         - json-server@0.17.4
@@ -30,16 +36,15 @@ test:
 api_endpoints: 
     - /stores
 version: "v1.0"
-last_updated: "2026-11-21"
+last_updated: "2026-12-04"
 # vale  on
 # markdownlint-enable
 ---
 
 # Get store by ID
 
-Returns an array of of `store` objects that contains
-only the store requested by the `id` parameter,
-if it exists.
+Returns the `store` resource requested
+by the `id` parameter, if it exists.
 
 Base endpoint:
 
@@ -59,6 +64,7 @@ Base endpoint:
 | ------ | ----- | -------- |
 | `Accept` | `application/json` | No |
 
+<<<<<<< Updated upstream
 ## Request body
 
 None.
@@ -67,6 +73,8 @@ None.
 
 Returns a `store` resource.
 
+=======
+>>>>>>> Stashed changes
 ## Examples
 
 ### `GET` example request
@@ -102,6 +110,10 @@ curl -G -H "Accept: application/json" \
     "open_now": true
   }
 ```
+
+## Returns
+
+Returns a specific `store` resource based on `id`.
 
 ## Response status
 
