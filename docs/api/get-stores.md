@@ -18,7 +18,7 @@ prerequisites:
     - /docs/quickstart
 related_pages: 
     - /docs/store
-examples: GET /stores/
+examples: GET /stores
 test:
     test_apps:
         - json-server@0.17.4

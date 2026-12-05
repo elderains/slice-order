@@ -19,7 +19,7 @@ related_pages:
 examples: []
 api_endpoints: []
 version: "v1.0"
-last_updated: "2026-11-19"
+last_updated: "2026-12-04"
 # vale  on
 # markdownlint-enable
 ---
@@ -34,14 +34,14 @@ franchise.
 Features include:
 
 * store and address lookup
+* create orders and order lookup
 * menu management by store
 * topping management
-* create orders and order lookup
 * webhook events to notify store of order status changes
 
-## Get started
+## Get Started
 
-Wondering where to begin? [Look up a store using our SliceOrder quickstart guide](/quickstart.md) to see how easy it is to use!
+Wondering where to begin? [Look up a store using the SliceOrder Quickstart guide](quickstart.md) to see how easy it is to use!
 
 ## Documentation
 
@@ -49,18 +49,18 @@ Looking for more information? Learn more here:
 
 * [Quickstart guide](quickstart.md)
 * [Tutorials](/docs/tutorials/tutorials.md)
-* [API Reference](#api-reference-docs)
+* [API Reference](#api-reference-documentation)
 
 ## Tutorials
 
 Learn how to do common tasks with SliceOrder.
 
-First, complete the [quickstart guide](quickstart.md).
+First, complete the [Quickstart guide](quickstart.md).
 You only have to do this one time per development system.
 
-After your system is ready, head to the [Tutorials](../docs/tutorials/tutorials.md) to learn more.
+After your system is ready, head to the [Tutorials](/docs/tutorials/tutorials.md) to learn more.
 
-## API reference docs
+## API Reference Documentation
 
 The API reference docs refer to a `{server_url}` when they
 refer to the URL of a resource. The `{server_url}` value depends
@@ -71,10 +71,10 @@ generally `http://localhost:3000`.
 
 SliceOrder includes five primary resources:
 
-| Resource | Description |
-| --- | --- |
-| `stores` | Stores and store locations |
-| `menus` | Menus available by store |
-| `toppings` | Available pizza toppings |
-| `orders` | Orders include status, store, pizza details, and more |
-| `webhook_endpoints` | Webhooks allow for automatic updates on order status |
+| Resource | Description | Reference page |
+| --- | --- | --- |
+| `stores` | Stores and store locations | [`store` resource](/docs/api/store.md) |
+| `orders` | Orders include status, store, pizza details, and more | [`order` resource](/docs/api/order.md) |
+| `menus` | Menus available by store | *coming soon* |
+| `toppings` | Available pizza toppings | *coming soon* |
+| `webhook_endpoints` | Webhooks allow for automatic updates on order status | *coming soon* |

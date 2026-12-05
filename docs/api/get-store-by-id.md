@@ -19,8 +19,7 @@ prerequisites:
 related_pages: 
     - api/store
     - api/get-stores
-    - docs/store
-    - docs/get-stores
+    - tutorials/get-a-store-by-id-tutorial
 examples: GET /stores/{id}
 test:
     test_apps:
@@ -59,14 +58,6 @@ Base endpoint:
 | Header | Value | Required |
 | ------ | ----- | -------- |
 | `Accept` | `application/json` | No |
-
-## Request body
-
-None.
-
-## Response Body
-
-Returns a specific `store` resource.
 
 ## Examples
 

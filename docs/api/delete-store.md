@@ -75,6 +75,10 @@ curl -X DELETE http://localhost:3000/stores/st_108
 {}
 ```
 
+## Returns
+
+Returns an empty JSON object upon success.
+
 ## Response status
 
 | HTTP status value | Description |

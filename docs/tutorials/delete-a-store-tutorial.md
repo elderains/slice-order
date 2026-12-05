@@ -76,14 +76,14 @@ Okay &mdash; you deleted a `store` by
 sending a `DELETE` request.
 
 In the future, if you'd like to make changes to a
-store, see the **[Edit a store tutorial](edit-a-store.md)** *(coming soon)*.
+store, see the **[Edit a store tutorial](edit-a-store-tutorial.md)** *(coming soon)*.
 
 If you encountered an error, refer to the
 **Troubleshooting** section below.
 
 ### Related topics
 
-- [**Get a list of all stores >**](../tutorials/get-all-stores.md)
+- [**Get a list of all stores >**](../tutorials/get-all-stores-tutorial.md)
 
 ## Troubleshooting
 
@@ -91,6 +91,6 @@ If you encountered an error, refer to the
 own **server url** where noted in the command.
 
 ***
-[**Tutorials**](/docs/tutorials/tutorials.md) |
-[**API Reference**](/docs/index.md#api-reference-docs)
+[**Tutorials**](tutorials.md) |
+[**API Reference**](../index.md#api-reference-docs)
 | Copyright &copy; elderains

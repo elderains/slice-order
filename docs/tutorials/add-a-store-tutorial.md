@@ -53,7 +53,7 @@ topic on the development system you'll use for this tutorial.
 of your choice and edit or replace the values with
 correct ones for your new store.
 
-For a description of each property, see the [`store` reference](../api/store.md). Make sure you give the new `store` a unique `id`.
+For a description of each property, see the [`store` reference](/docs/api/store.md). Make sure you give the new `store` a unique `id`.
 A new store will have a unique name and address.
 Order types, delivery fee, open/close hours, etc.
 may differ from store to store.
@@ -89,7 +89,7 @@ may differ from store to store.
     json-server -w pizzaSlicedb.json
     ```
 
-2. `POST` a list of stores with the following `curl`
+2. `POST` a new store with the following `curl`
 command, substituting your actual server URL for
 `{server_url}` and your own store's values:
 
@@ -137,14 +137,14 @@ Cool &mdash; you added a new `store` by
 sending a `POST` request.
 
 In the future, if you'd like to make changes to a
-store, see the **[Edit a store tutorial](edit-a-store.md)**.
+store, see the **[Edit a store tutorial](edit-a-store-tutorial.md)**.
 
 If you encountered an error, refer to the
 **Troubleshooting** section below.
 
 ### Related tutorials
 
-- [**Get a list of all stores >**](get-all-stores.md)
+- [**Get a list of all stores >**](get-all-stores-tutorial.md)
 
 ## Troubleshooting
 
