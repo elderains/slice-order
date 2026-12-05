@@ -21,7 +21,7 @@ examples: []
 api_endpoints: 
     - GET /stores
 version: "v1.0"
-last_updated: "2026-11-19"
+last_updated: "2026-12-05"
 # vale  on
 # markdownlint-enable
 ---
@@ -41,14 +41,14 @@ a [store](../api/store.md).
 
 ## Prerequisites
 
-Make sure you've completed the [Quickstart guide](../../docs/quickstart.md)
+Make sure you've completed the [Quickstart guide](../quickstart.md)
 topic on the development system you'll use for this tutorial.
 
 ## Step 1: GET the store information
 
 Before you attempt the request for the store info,
 you need to have the ID number if you don't already.
-To get an ID number, see the [Get all stores tutorial](get-all-stores.md).
+To get an ID number, see the [Get all stores tutorial](get-all-stores-tutorial.md).
 At that point, you'll have the store information anyway,
 but in the future if you know the ID number, you can
 retrieve the information by following below:
@@ -99,9 +99,9 @@ If you got stuck, refer to the **Troubleshooting** section below.
 
 ### Related topics
 
-- [**Get all stores >**](/docs/tutorials/get-all-stores.md)
+- [**Get all stores >**](get-all-stores-tutorial.md)
 
-- [**Store API reference >**](/docs/api/store.md)
+- [**Store API reference >**](../api/store.md)
 
 ## Troubleshooting
 
@@ -112,6 +112,6 @@ correct ID number, as you may have entered one that doesn't
 exist.
 
 ***
-[**Tutorials**](/docs/tutorials/tutorials.md) |
-[**API Reference**](/docs/index.md#api-reference-docs)
+[**Tutorials**](tutorials.md) |
+[**API Reference**](../index.md#api-reference-docs)
 | Copyright &copy; elderains
