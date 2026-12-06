@@ -41,7 +41,7 @@ using the `PATCH` method.
 
 ## Prerequisites
 
-Make sure you've completed the [Quickstart guide](../../docs/quickstart.md)
+Make sure you've completed the [Quickstart guide](../quickstart.md)
 topic on the development system you'll use for this tutorial.
 
 ## Step 1: PATCH or edit a store's information
@@ -113,7 +113,7 @@ If you got stuck, refer to the **Troubleshooting** section below.
 
 - [**Add your first store >**](add-a-store-tutorial.md)
 
-- [**`Store` API reference >**](/docs/api/store.md)
+- [**`Store` API reference >**](../api/store.md)
 
 ## Troubleshooting
 
