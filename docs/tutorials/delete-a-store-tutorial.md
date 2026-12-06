@@ -41,7 +41,7 @@ The `DELETE` method utilized here allows you to delete
 
 ## Prerequisites
 
-Make sure you've completed the [Quickstart guide](../../docs/quickstart.md)
+Make sure you've completed the [Quickstart guide](../quickstart.md)
 topic on the development system you'll use for this tutorial.
 
 ## Step 1: Send a `DELETE` Request
@@ -76,7 +76,7 @@ Okay &mdash; you deleted a `store` by
 sending a `DELETE` request.
 
 In the future, if you'd like to make changes to a
-store, see the **[Edit a store tutorial](edit-a-store-tutorial.md)** *(coming soon)*.
+store, see the **[Edit a store tutorial](edit-a-store-tutorial.md)**.
 
 If you encountered an error, refer to the
 **Troubleshooting** section below.

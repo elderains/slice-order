@@ -74,8 +74,8 @@ SliceOrder includes five primary resources:
 
 | Resource | Description | Reference page |
 | --- | --- | --- |
-| `stores` | Stores and store locations | [`store` resource](/docs/api/store.md) |
-| `orders` | Orders include status, store, pizza details, and more | [`order` resource](/docs/api/order.md) |
+| `stores` | Stores and store locations | [`store` resource](/api/store.md) |
+| `orders` | Orders include status, store, pizza details, and more | [`order` resource](/api/order.md) |
 | `menus` | Menus available by store | *coming soon* |
 | `toppings` | Available pizza toppings | *coming soon* |
 | `webhook_endpoints` | Webhooks allow for automatic updates on order status | *coming soon* |
