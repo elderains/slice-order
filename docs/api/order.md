@@ -55,7 +55,7 @@ a pizza order:
 * Order cost totals and fees
 
 Before you can create an `order` resource in the service,
-you must create a `store` resource to assign them to.
+you must have an existing `store` resource to assign it to.
 
 Learn more about the [store](/store.md) resource.
 

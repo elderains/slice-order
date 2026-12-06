@@ -36,7 +36,7 @@ last_updated: "2026-12-06"
 # markdownlint-enable
 ---
 
-# `PUT` or overwrite an order by ID
+# `PUT` or overwrite an order
 
 <!-- vale write-good = NO -->
 <!-- vale Google.Passive = NO -->

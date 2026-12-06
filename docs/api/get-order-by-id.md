@@ -35,7 +35,7 @@ last_updated: "2026-12-06"
 # markdownlint-enable
 ---
 
-# Get order by ID
+# Get an order by ID
 
 Returns the `order` resource requested
 by the `id` parameter, if it exists.
