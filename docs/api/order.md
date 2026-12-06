@@ -3,8 +3,9 @@
 # vale off
 # tags used by just-the-docs theme
 layout: default
-nav_order: 1
+nav_order: 4
 has_children: true
+has_toc: false
 # tags used by AI files
 description: Information about the `order` resource
 topic_type: reference
@@ -114,12 +115,12 @@ Example `order` resource:
 
 ## Create operations
 
-* [Add store](add-order.md)
+* [Add order](add-order.md)
 
 ## Edit operations
 
-* [Edit store](edit-order.md)
+* [Edit order](edit-order.md)
 
 ## Delete operations
 
-* [Delete store](delete-order.md)
+* [Delete order](delete-order.md)
