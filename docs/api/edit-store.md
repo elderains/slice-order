@@ -59,7 +59,7 @@ There must be an existing `store` in the service.
 
 | Parameter name | Type | Description |
 | ------------- | ----------- | ----------- |
-| `id` | number | The ID number of the task resource |
+| `id` | number | The ID number of the store resource |
 
 ## Request headers
 
@@ -67,7 +67,9 @@ There must be an existing `store` in the service.
 | ------------- | ----------- | ----------- |
 | `Content-Type` | `application/JSON` | Tells the server you are sending data in JSON format. |
 
-## Request example
+## Examples
+
+### `PATCH` example request
 
 ```bash
 curl -X PATCH http://localhost:3000/stores/st_107 \
@@ -75,7 +77,7 @@ curl -X PATCH http://localhost:3000/stores/st_107 \
      -d '{"hours": {"open":"09:00"}}'
 ```
 
-## Response example
+### `PATCH` example response
 
 ```json
 {

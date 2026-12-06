@@ -44,7 +44,7 @@ by the `id` parameter, if it exists.
 Base endpoint:
 
 ```shell
-{server_url}/stores
+{server_url}/stores{id}
 ```
 
 ## Parameters
