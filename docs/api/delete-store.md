@@ -35,7 +35,7 @@ last_updated: "2026-12-04"
 # markdownlint-enable
 ---
 
-# `DELETE` a store by ID
+# Delete a store
 
 <!-- vale write-good = NO -->
 <!-- vale Google.Passive = NO -->

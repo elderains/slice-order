@@ -35,7 +35,7 @@ last_updated: "2026-12-04"
 # markdownlint-enable
 ---
 
-# `DELETE` an order by ID
+# Delete an order
 
 <!-- vale write-good = NO -->
 <!-- vale Google.Passive = NO -->

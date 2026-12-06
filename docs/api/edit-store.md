@@ -36,7 +36,7 @@ last_updated: "2026-12-05"
 # markdownlint-enable
 ---
 
-# `PATCH` or edit a store
+# Update a store
 
 <!-- vale write-good = NO -->
 <!-- vale Google.Passive = NO -->
