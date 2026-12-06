@@ -63,13 +63,15 @@ Endpoint:
 | ------------- | ----------- | ----------- |
 | `Content-Type` | `application/JSON` | Tells the server you are sending data in JSON format. |
 
-## Request example
+## Examples
+
+### `DELETE` example request
 
 ```bash
 curl -X DELETE http://localhost:3000/stores/st_108
 ```
 
-## Response example
+### `DELETE` example response
 
 ```bash
 {}

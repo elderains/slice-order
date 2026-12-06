@@ -31,19 +31,15 @@ last_updated: "2026-12-05"
 SliceOrder is a REST API for pizza franchises
 to manage orders and menus.
 
-A useful function of the app is to retreive location,
-hours, and delivery information for
-a [store](../api/store.md).
-
 **In this tutorial, you'll learn**:
 
-- How to retrieve a list of all SliceOrder pizza store locations.
+- How to look up all SliceOrder pizza store locations.
 
 The `GET` method utilized here allows you to retrieve
 a list of `stores` in the service.
 
 This can be useful when you need to know where all SliceOrder
-pizza stores are and need to determine the closest one for
+pizza stores are and determine the closest one for
 a delivery order.
 
 ## Prerequisites

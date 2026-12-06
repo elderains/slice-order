@@ -33,7 +33,7 @@ last_updated: "2026-11-21"
 These tutorials are available to help you start using the **Slice
 Order API**.
 
-Be sure to complete the [Quickstart guide](/docs/quickstart.md)
+Be sure to complete the [Quickstart guide](../quickstart.md)
 before you start your first tutorial.
 
 * [Add a store](add-a-store-tutorial.md)

@@ -120,7 +120,7 @@ If you got stuck, refer to the **Troubleshooting** section below.
 - Ensure you have the correct ID number when sending the
 `PATCH` request, or you can update the wrong `store`.
 - If the response includes a new, unexpected value, you
-likely mistyped `open` and added a new property.
+likely mistyped the property (this refers to `open` in the example above) and added a new property.
 - **Couldn't resolve host error**: make sure you input your
 server URL into the command correctly.
 - **Returned a response of `{}`**: make sure you input the

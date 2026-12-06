@@ -71,7 +71,9 @@ a new resource if the specified `id` does not already exist.
 | ------------- | ----------- | ----------- |
 | `Content-Type` | `application/JSON` | Tells the server you are sending data in JSON format. |
 
-## Request example
+## Examples
+
+### `PUT` example request
 
 ```bash
 curl -X PUT http://localhost:3000/stores/st_104 \
@@ -99,7 +101,7 @@ curl -X PUT http://localhost:3000/stores/st_104 \
          }'
 ```
 
-## Response example
+### `PUT` example response
 
 ```json
 {

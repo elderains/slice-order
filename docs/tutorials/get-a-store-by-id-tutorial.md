@@ -37,7 +37,7 @@ a [store](../api/store.md).
 
 **In this tutorial, you'll learn**:
 
-- How to retrieve details for a specific location.
+- How to retrieve details for a specific store location.
 
 ## Prerequisites
 
@@ -50,7 +50,7 @@ Before you attempt the request for the store info,
 you need to have the ID number if you don't already.
 To get an ID number, see the [Get all stores tutorial](get-all-stores-tutorial.md).
 At that point, you'll have the store information anyway,
-but in the future if you know the ID number, you can
+but in the future if you know the store ID number, you can
 retrieve the information by following below:
 
 1. Request the store information with the curl
