@@ -34,7 +34,7 @@ last_updated: "2026-12-04"
 # markdownlint-enable
 ---
 
-# Add a store
+# Create a store
 
 Adds a new `store` resource to the database
 based on values set in the `POST` request.

@@ -36,7 +36,7 @@ last_updated: "2026-11-28"
 # markdownlint-enable
 ---
 
-# `PUT` or overwrite a store
+# Overwrite a store
 
 <!-- vale write-good = NO -->
 <!-- vale Google.Passive = NO -->

@@ -34,7 +34,7 @@ last_updated: "2026-12-02"
 # markdownlint-enable
 ---
 
-# Add an order
+# Create an order
 
 Adds a new `order` resource to the database based on values set in the `POST` request.
 

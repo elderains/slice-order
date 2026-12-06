@@ -36,7 +36,7 @@ last_updated: "2026-12-04"
 # markdownlint-enable
 ---
 
-# Get store by ID
+# Retrieve a store
 
 Returns the `store` resource requested
 by the `id` parameter, if it exists.
