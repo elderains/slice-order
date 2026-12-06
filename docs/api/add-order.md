@@ -4,7 +4,7 @@
 # tags used by just-the-docs theme
 layout: default
 parent: order resource
-nav_order: 3
+nav_order: 1
 # tags used by AI files
 description: Add an `order` resource
 topic_type: reference
