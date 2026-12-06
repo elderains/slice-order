@@ -1,3 +1,3 @@
 # SliceOrder API
 
-A README.md file for the SliceOrder API.
+Head to the [SliceOrder API documentation](https://elderains.github.io/slice-order/) to learn more.
