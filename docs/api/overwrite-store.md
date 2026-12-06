@@ -15,11 +15,11 @@ categories:
 ai_relevance: high
 importance: 8
 prerequisites: 
-    - /docs/quickstart
+    - quickstart
 related_pages: 
-    - api/store
-    - api/get-stores
-    - api/edit-store
+    - store
+    - get-stores
+    - edit-store
 examples: []
 test:
     test_apps:

@@ -17,7 +17,7 @@ importance: 8
 prerequisites: 
     - /docs/quickstart
 related_pages: 
-    - docs/api/order
+    - order
 examples: []
 test:
     test_apps:
@@ -63,53 +63,53 @@ curl -X POST http://localhost:3000/orders \
   -H "Content-Type: application/json" \
   -d '
   {
-    "id": "ord_8f3a21",
-      "order_id": "ord_8f3a21",
-      "status": "received",
-      "store_id": "st_104",
-      "type": "delivery",
-      "items": [
-        {
-          "sku": "margherita",
-          "size": "large",
-          "qty": 1,
-          "toppings": [],
-          "line_total": 12.5
-        }
-      ],
-      "subtotal": 12.5,
-      "delivery_fee": 2,
-      "total": 14.5,
-      "eta_minutes": 35,
-      "scheduled_for": null,
-      "created_at": "2026-11-10T19:42:10Z"
-}'
+    "id": "ord_000006",
+    "order_id": "ord_000006",
+    "status": "received",
+    "store_id": "st_106",
+    "type": "delivery",
+    "items": [
+      {
+        "sku": "pepperoni_classic",
+        "size": "large",
+        "qty": 1,
+        "toppings": [],
+        "line_total": 13.5
+      }
+    ],
+    "subtotal": 13.5,
+    "delivery_fee": 2,
+    "total": 15.5,
+    "eta_minutes": 30,
+    "scheduled_for": null,
+    "created_at": "2026-12-06T20:42:10Z"
+  }'
 ```
 
 ### `POST` example response
 
 ```json
    {
-    "id": "ord_8f3a21",
-      "order_id": "ord_8f3a21",
-      "status": "received",
-      "store_id": "st_104",
-      "type": "delivery",
-      "items": [
-        {
-          "sku": "margherita",
-          "size": "large",
-          "qty": 1,
-          "toppings": [],
-          "line_total": 12.5
-        }
-      ],
-      "subtotal": 12.5,
-      "delivery_fee": 2,
-      "total": 14.5,
-      "eta_minutes": 35,
-      "scheduled_for": null,
-      "created_at": "2026-11-10T19:42:10Z"
+    "id": "ord_000006",
+    "order_id": "ord_000006",
+    "status": "received",
+    "store_id": "st_106",
+    "type": "delivery",
+    "items": [
+      {
+        "sku": "pepperoni_classic",
+        "size": "large",
+        "qty": 1,
+        "toppings": [],
+        "line_total": 13.5
+      }
+    ],
+    "subtotal": 13.5,
+    "delivery_fee": 2,
+    "total": 15.5,
+    "eta_minutes": 30,
+    "scheduled_for": null,
+    "created_at": "2026-12-06T20:42:10Z"
 }'
 ```
 
