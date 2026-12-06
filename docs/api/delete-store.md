@@ -55,7 +55,7 @@ Endpoint:
 
 | Parameter name | Type | Description |
 | ------------- | ----------- | ----------- |
-| `id` | number | The ID number of the task resource |
+| `id` | number | The ID number of the store resource |
 
 ## Request headers
 

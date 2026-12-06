@@ -15,7 +15,7 @@ categories:
 ai_relevance: high
 importance: 8
 prerequisites: 
-    - quickstart
+    - /docs/quickstart
 related_pages: 
     - order
     - get-orders

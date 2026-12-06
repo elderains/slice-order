@@ -18,8 +18,8 @@ importance: 8
 prerequisites: 
     - /docs/quickstart
 related_pages: 
-    - /api/get-stores
-    - /api/add-store
+    - get-stores
+    - add-store
 examples: []
 api_endpoints: 
     - /stores

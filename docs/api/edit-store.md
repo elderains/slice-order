@@ -17,9 +17,9 @@ importance: 8
 prerequisites: 
     - /docs/quickstart
 related_pages: 
-    - api/store
-    - api/get-stores
-    - api/overwrite-store
+    - store
+    - get-stores
+    - overwrite-store
 examples: []
 test:
     test_apps:

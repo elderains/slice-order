@@ -569,21 +569,23 @@
     {
       "id": "ord_000005",
       "order_id": "ord_000005",
-      "status": "received",
+      "status": "ready_for_pickup",
       "store_id": "st_105",
-      "type": "delivery",
+      "type": "pickup",
       "items": [
         {
           "sku": "margherita",
           "size": "medium",
-          "qty": 1,
-          "toppings": [],
-          "line_total": 11
+          "qty": 2,
+          "toppings": [
+            "extra_cheese"
+          ],
+          "line_total": 22
         }
       ],
-      "subtotal": 11,
+      "subtotal": 22,
       "delivery_fee": 2,
-      "total": 13,
+      "total": 24,
       "eta_minutes": 30,
       "scheduled_for": null,
       "created_at": "2026-12-06T19:42:10Z"

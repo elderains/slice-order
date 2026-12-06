@@ -17,7 +17,7 @@ importance: 8
 prerequisites: 
     - /docs/quickstart
 related_pages: 
-    - api/store
+    - store
 examples: []
 test:
     test_apps:
