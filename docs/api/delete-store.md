@@ -43,7 +43,7 @@ last_updated: "2026-12-04"
 <!-- vale Google.Parens = NO -->
 <!-- vale Google.Acronyms = NO -->
 
-Deletes the store resource specified by the `id`.
+`DELETE` the store resource specified by the `id`.
 
 Endpoint:
 

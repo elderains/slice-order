@@ -36,7 +36,7 @@ last_updated: "2026-12-06"
 
 # List all orders
 
-Returns an array of `order` resources that contains
+`GET` an array of `order` resources that contains
 all orders within the API.
 
 Base endpoint:

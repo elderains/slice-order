@@ -29,7 +29,7 @@ test:
     testable:
         - PUT example
 api_endpoints: 
-    - /stores
+    - /orders
 version: "v1.0"
 last_updated: "2026-12-06"
 # vale  on
@@ -44,8 +44,8 @@ last_updated: "2026-12-06"
 <!-- vale Google.Parens = NO -->
 <!-- vale Google.Acronyms = NO -->
 
-Returns an overwritten array of order data reflecting
-the changes in the `PUT` request for the order
+`PUT` an overwritten array of order data reflecting
+the changes in the request for the order
 specified with the `id`.
 
 Endpoint:
@@ -53,8 +53,6 @@ Endpoint:
 ```shell
 {server_url}/orders/{id}
 ```
-
-Contains information about an `order` resource in the API.
 
 This will overwrite an existing resource in the API or create
 a new resource if the specified `id` does not already exist.

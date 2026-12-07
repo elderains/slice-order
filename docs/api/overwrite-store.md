@@ -44,8 +44,8 @@ last_updated: "2026-11-28"
 <!-- vale Google.Parens = NO -->
 <!-- vale Google.Acronyms = NO -->
 
-Returns an overwritten array of store data reflecting
-the changes in the `PUT` request for the store
+`PUT` an overwritten array of store data reflecting
+the changes in the request for the store
 specified with the `id`.
 
 Endpoint:
@@ -53,8 +53,6 @@ Endpoint:
 ```shell
 {server_url}/stores/{id}
 ```
-
-Contains information about a `store` resource in the API.
 
 This will overwrite an existing resource in the API or create
 a new resource if the specified `id` does not already exist.

@@ -38,7 +38,7 @@ last_updated: "2026-12-04"
 
 # Retrieve a store
 
-Returns the `store` resource requested
+`GET` the `store` resource requested
 by the `id` parameter, if it exists.
 
 Base endpoint:

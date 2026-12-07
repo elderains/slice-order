@@ -28,7 +28,7 @@ test:
     testable:
         - DELETE example
 api_endpoints: 
-    - /stores
+    - /orders
 version: "v1.0"
 last_updated: "2026-12-04"
 # vale  on
@@ -43,7 +43,7 @@ last_updated: "2026-12-04"
 <!-- vale Google.Parens = NO -->
 <!-- vale Google.Acronyms = NO -->
 
-Deletes the order resource specified by the `id`.
+`DELETE` the order resource specified by the `id`.
 
 Endpoint:
 

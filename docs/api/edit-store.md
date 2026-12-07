@@ -44,14 +44,14 @@ last_updated: "2026-12-05"
 <!-- vale Google.Parens = NO -->
 <!-- vale Google.Acronyms = NO -->
 
+`PATCH` the `store` resource referenced by `id` by
+resetting values of specified properties.
+
 Endpoint:
 
 ```shell
 {server_url}/stores/{id}
 ```
-
-Updates the `store` resource referenced by `id` by
-resetting values of specified properties.
 
 There must be an existing `store` in the service.
 

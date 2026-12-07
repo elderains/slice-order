@@ -36,8 +36,8 @@ last_updated: "2026-12-04"
 
 # Create a store
 
-Adds a new `store` resource to the database
-based on values set in the `POST` request.
+`POST` a new `store` resource to the database
+based on values set in the request.
 
 Base endpoint:
 
