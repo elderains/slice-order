@@ -36,7 +36,7 @@ last_updated: "2026-11-21"
 
 # List all stores
 
-Returns an array of `store` resources that contains
+`GET` an array of `store` resources that contains
 all stores within the API.
 
 Base endpoint:

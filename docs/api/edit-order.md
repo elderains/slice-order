@@ -44,14 +44,14 @@ last_updated: "2026-12-06"
 <!-- vale Google.Parens = NO -->
 <!-- vale Google.Acronyms = NO -->
 
+`PATCH` the specified `order` resource by
+resetting values of certain properties.
+
 Endpoint:
 
 ```shell
 {server_url}/orders/{id}
 ```
-
-Updates the specified `order` resource by
-resetting values of certain properties.
 
 There must be an existing `order` in the service.
 

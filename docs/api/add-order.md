@@ -27,7 +27,7 @@ test:
     testable:
         - POST example
 api_endpoints: 
-    - /stores
+    - /orders
 version: "v1.0"
 last_updated: "2026-12-02"
 # vale  on
@@ -36,9 +36,9 @@ last_updated: "2026-12-02"
 
 # Create an order
 
-Adds a new `order` resource to the database based on values set in the `POST` request.
+`POST` a new `order` resource to the database based on values set in the request.
 
-Base endpoint:
+Endpoint:
 
 ```shell
 {server_url}/orders

@@ -37,7 +37,7 @@ last_updated: "2026-12-06"
 
 # Retrieve an order
 
-Returns the `order` resource requested
+`GET` the `order` resource requested
 by the `id` parameter, if it exists.
 
 Base endpoint:
