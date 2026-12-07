@@ -25,7 +25,7 @@ last_updated: "2026-11-19"
 # vale  on
 # markdownlint-enable
 ---
-# Tutorial - Edit a Store
+# Tutorial - Update a Store
 
 <!-- vale Google.Acronyms = off -->
 SliceOrder is a REST API for pizza franchises
@@ -48,7 +48,7 @@ topic on the development system you'll use for this tutorial.
 
 1. Before you attempt the request for the store info
 you need to have the ID number if you don't already.
-To get an ID number, see the [Get all stores tutorial](get-all-stores-tutorial.md).
+To get an ID number, see the [List all stores tutorial](get-all-stores-tutorial.md).
 
 2. Update an existing `store` resource by specifying
 the store's `id` and providing a new property value.

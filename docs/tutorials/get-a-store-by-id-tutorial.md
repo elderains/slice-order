@@ -25,7 +25,7 @@ last_updated: "2026-12-05"
 # vale  on
 # markdownlint-enable
 ---
-# Tutorial - Get a Store by ID
+# Tutorial - Retrieve a store by ID
 
 <!-- vale Google.Acronyms = off -->
 SliceOrder is a REST API for pizza franchises
@@ -48,7 +48,7 @@ topic on the development system you'll use for this tutorial.
 
 Before you attempt the request for the store info,
 you need to have the ID number if you don't already.
-To get an ID number, see the [Get all stores tutorial](get-all-stores-tutorial.md).
+To get an ID number, see the [List all stores tutorial](get-all-stores-tutorial.md).
 At that point, you'll have the store information anyway,
 but in the future if you know the store ID number, you can
 retrieve the information by following below:
@@ -99,7 +99,7 @@ If you got stuck, refer to the **Troubleshooting** section below.
 
 ### Related topics
 
-- [**Get all stores >**](get-all-stores-tutorial.md)
+- [**List all stores tutorial >**](get-all-stores-tutorial.md)
 
 - [**Store API reference >**](../api/store.md)
 

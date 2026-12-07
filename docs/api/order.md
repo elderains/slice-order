@@ -110,17 +110,17 @@ Example `order` resource:
 
 ## Read operations
 
-* [Get all orders](get-orders.md)
-* [Get order by ID](get-order-by-id.md)
+* [List all orders](get-orders.md)
+* [Retrieve an order](get-order-by-id.md)
 
 ## Create operations
 
-* [Add order](add-order.md)
+* [Create an order](add-order.md)
 
 ## Edit operations
 
-* [Edit order](edit-order.md)
+* [Update an order](edit-order.md)
 
 ## Delete operations
 
-* [Delete order](delete-order.md)
+* [Delete an order](delete-order.md)

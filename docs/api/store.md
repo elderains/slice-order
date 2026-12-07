@@ -94,17 +94,17 @@ Example `store` resource
 
 ## Read operations
 
-* [Get all stores](get-stores.md)
-* [Get store by ID](get-store-by-id.md)
+* [List all stores](get-stores.md)
+* [Retrieve a store](get-store-by-id.md)
 
 ## Create operations
 
-* [Add store](add-store.md)
+* [Create a store](add-store.md)
 
 ## Edit operations
 
-* [Edit store](edit-store.md)
+* [Update a store](edit-store.md)
 
 ## Delete operations
 
-* [Delete store](delete-store.md)
+* [Delete a store](delete-store.md)

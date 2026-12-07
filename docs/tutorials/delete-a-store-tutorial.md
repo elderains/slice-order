@@ -76,14 +76,14 @@ Okay &mdash; you deleted a `store` by
 sending a `DELETE` request.
 
 In the future, if you'd like to make changes to a
-store, see the **[Edit a store tutorial](edit-a-store-tutorial.md)**.
+store, see the **[Update a store tutorial](edit-a-store-tutorial.md)**.
 
 If you encountered an error, refer to the
 **Troubleshooting** section below.
 
 ### Related topics
 
-- [**Get a list of all stores >**](../tutorials/get-all-stores-tutorial.md)
+- [**List all stores tutorial >**](../tutorials/get-all-stores-tutorial.md)
 
 ## Troubleshooting
 
