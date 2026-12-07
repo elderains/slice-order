@@ -25,7 +25,7 @@ last_updated: "2026-12-04"
 # vale  on
 # markdownlint-enable
 ---
-# Tutorial - Add a Store
+# Tutorial - Create a Store
 
 <!-- vale Google.Acronyms = off -->
 SliceOrder is a REST API for pizza franchises
@@ -137,14 +137,14 @@ Cool &mdash; you added a new `store` by
 sending a `POST` request.
 
 In the future, if you'd like to make changes to a
-store, see the **[Edit a store tutorial](edit-a-store-tutorial.md)**.
+store, see the **[Update a store tutorial](edit-a-store-tutorial.md)**.
 
 If you encountered an error, refer to the
 **Troubleshooting** section below.
 
 ### Related tutorials
 
-- [**Get a list of all stores >**](get-all-stores-tutorial.md)
+- [**List all stores tutorial >**](get-all-stores-tutorial.md)
 
 ## Troubleshooting
 

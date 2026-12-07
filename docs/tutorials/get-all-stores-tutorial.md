@@ -25,7 +25,7 @@ last_updated: "2026-12-05"
 # vale  on
 # markdownlint-enable
 ---
-# Tutorial - Get All Stores
+# Tutorial - List all stores
 
 <!-- vale Google.Acronyms = off -->
 SliceOrder is a REST API for pizza franchises
@@ -118,7 +118,7 @@ associated properties, like address, order type, etc.:
 Nice &mdash; you retrieved a list of `stores`.
 
 In the future, if you'd like to request the information
-for a *specific* store, try the **[Get store by ID tutorial](get-a-store-by-id-tutorial.md)**.
+for a *specific* store, try the **[Retrieve a store by ID tutorial](get-a-store-by-id-tutorial.md)**.
 
 If you got stuck, refer to the **Troubleshooting** section below.
 
@@ -126,7 +126,7 @@ If you got stuck, refer to the **Troubleshooting** section below.
 
 - [**Add your first store >**](add-a-store-tutorial.md)
 
-- [**Edit store details >**](edit-a-store-tutorial.md)
+- [**Update a store tutorial >**](edit-a-store-tutorial.md)
 
 ## Troubleshooting
 
