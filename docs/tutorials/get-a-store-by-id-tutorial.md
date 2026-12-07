@@ -62,6 +62,13 @@ server and `{id}` for the store you need info for:
     --url "http://{server_url}/stores/{id}"
     ```
 
+    **Example Request**
+
+     ```bash
+    curl -G -H "Accept: application/json" \
+    --url "http://localhost:3000/stores/st_102"
+    ```
+
 2. The response should include the information
 for the store `id` you specified in the request,
 similar to this example:
