@@ -3,8 +3,8 @@
 # vale off
 # tags used by just-the-docs theme
 layout: default
-parent: store tutorials
-nav_order: 5
+parent: tutorials
+nav_order: 6
 # tags used by AI files
 description: Delete a store
 topic_type: tutorial
