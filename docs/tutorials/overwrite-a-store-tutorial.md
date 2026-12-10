@@ -3,7 +3,7 @@
 # vale off
 # tags used by just-the-docs theme
 layout: default
-parent: Tutorials
+parent: store tutorials
 nav_order: 6
 # tags used by AI files
 description: PUT a store
@@ -33,7 +33,7 @@ to manage orders and menus.
 
 If there is an occasion where you need to fully
 replace a store resource, such as for a store relocation
-with changes in service fees or hours, you can do so 
+with changes in service fees or hours, you can do so
 using this tutorial.
 
 Note that fields omitted using this method can result
@@ -106,7 +106,7 @@ you need to change:
     ```
 
 3. Review the response and confirm the correct properties
-were updated and nothing was omitted. In the example above, 
+were updated and nothing was omitted. In the example above,
 the address, delivery fee, and hours were updated.
 
     ```json
