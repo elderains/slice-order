@@ -25,7 +25,7 @@ last_updated: "2026-12-04"
 # vale  on
 # markdownlint-enable
 ---
-# Tutorial - Create a Store
+# Create a Store
 
 <!-- vale Google.Acronyms = off -->
 SliceOrder is a REST API for pizza franchises
