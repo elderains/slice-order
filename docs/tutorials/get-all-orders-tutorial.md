@@ -3,8 +3,8 @@
 # vale off
 # tags used by just-the-docs theme
 layout: default
-parent: order tutorials
-nav_order: 2
+parent: tutorials
+nav_order: 8
 # tags used by AI files
 description: Get all `order` resources
 topic_type: tutorial
