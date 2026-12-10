@@ -3,7 +3,7 @@
 # vale off
 # tags used by just-the-docs theme
 layout: default
-parent: tutorials
+parent: Tutorials
 nav_order: 2
 # tags used by AI files
 description: Get all `store` resources
