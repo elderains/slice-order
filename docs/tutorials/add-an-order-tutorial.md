@@ -3,7 +3,7 @@
 # vale off
 # tags used by just-the-docs theme
 layout: default
-parent: Tutorials
+parent: order tutorials
 nav_order: 1
 # tags used by AI files
 description: Add an order
@@ -25,7 +25,7 @@ last_updated: "2026-12-08"
 # vale  on
 # markdownlint-enable
 ---
-# Tutorial - Create an Order
+# Create an Order
 
 <!-- vale Google.Acronyms = off -->
 SliceOrder is a REST API for pizza franchises
