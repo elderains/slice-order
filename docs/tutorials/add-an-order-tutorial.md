@@ -4,7 +4,7 @@
 # tags used by just-the-docs theme
 layout: default
 parent: Tutorials
-nav_order: 7
+nav_order: 1
 # tags used by AI files
 description: Add an order
 topic_type: tutorial
