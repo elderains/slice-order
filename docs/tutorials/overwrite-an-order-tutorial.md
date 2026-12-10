@@ -32,7 +32,7 @@ SliceOrder is a REST API for pizza franchises
 to manage orders and menus.
 
 If there is an occasion where you need to fully
-replace an order resource, you can do so 
+replace an order resource, you can do so
 using this tutorial.
 
 Note that fields omitted using this method can result
@@ -107,7 +107,7 @@ you need to change:
     ```
 
 3. Review the response and confirm the correct properties
-were updated and nothing was omitted. In the example above, 
+were updated and nothing was omitted. In the example above,
 the address, delivery fee, and hours were updated.
 
     ```json

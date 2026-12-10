@@ -4,7 +4,7 @@
 # tags used by just-the-docs theme
 layout: default
 nav_order: 2
-parent: tutorials.md
+parent: tutorials
 has_children: true
 has_toc: false
 # tags used by AI files
