@@ -26,18 +26,26 @@ last_updated: "2026-12-04"
 
 # SliceOrder API
 
-## Overview
+## It's Pizza Time
 
-SliceOrder is a REST API that manages orders for a pizza
-franchise.
+Welcome to SliceOrder, a cloud-hosted order management tool for
+your pizza business.
 
-Features include:
+### Keep track of your orders
 
-* store and address lookup
-* create orders and order lookup
-* menu management by store
-* topping management
-* webhook events to notify store of order status changes
+Manage incoming orders and maintain a log of past orders to
+inform sales and inventory data.
+
+### Manage menus
+
+Customers love variety, and menu management is easy with
+SliceOrder. Each store location can have its own custom menu.
+
+### Notifications for order status changes
+
+SliceOrder utilizes webhooks to auto-update each order
+status when it changes -- no need to submit a new request
+to check the status.
 
 ## Get Started
 
