@@ -3,7 +3,7 @@
 # vale off
 # tags used by just-the-docs theme
 layout: default
-parent: Tutorials
+parent: order tutorials
 nav_order: 1
 # tags used by AI files
 description: Add an order
@@ -51,7 +51,7 @@ topic on the development system you'll use for this tutorial.
 of your choice and edit or replace the values with
 correct ones for a new order.
 
-For a description of each property, see the [`order` reference](../api/order.md). 
+For a description of each property, see the [`order` reference](../api/order.md).
 Make sure you give the new `order` a unique `id`
 that is shared by the `order_id`.
 
