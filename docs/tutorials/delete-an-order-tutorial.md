@@ -3,7 +3,7 @@
 # vale off
 # tags used by just-the-docs theme
 layout: default
-parent: Tutorials
+parent: order tutorials
 nav_order: 5
 # tags used by AI files
 description: Delete an order
