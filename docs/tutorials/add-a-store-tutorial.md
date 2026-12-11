@@ -107,29 +107,29 @@ received. Note that the values should be the same
 as you used in your **Request body**. It should
 look similar to this:
 
-    ```json
-    {
-    "id": "st_108",
-    "name": "SliceOrder Pioneer Square",
-    "address": {
-        "line1": "100 S. King St.",
-        "city": "Seattle",
-        "state": "WA",
-        "zip": "98104"
-    },
-    "order_types": [
-        "pickup",
-        "delivery"
-    ],
-    "delivery_fee": 2,
-    "hours": {
-        "open": "11:00",
-        "close": "22:00"
-    },
-    "timezone": "America/Los_Angeles",
-    "open_now": true
-    }
-    ```
+```json
+{
+"id": "st_108",
+"name": "SliceOrder Pioneer Square",
+"address": {
+    "line1": "100 S. King St.",
+    "city": "Seattle",
+    "state": "WA",
+    "zip": "98104"
+},
+"order_types": [
+    "pickup",
+    "delivery"
+],
+"delivery_fee": 2,
+"hours": {
+    "open": "11:00",
+    "close": "22:00"
+},
+"timezone": "America/Los_Angeles",
+"open_now": true
+}
+```
 
 ## Wrap-up and next steps
 
