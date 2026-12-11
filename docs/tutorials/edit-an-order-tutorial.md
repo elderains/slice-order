@@ -132,5 +132,5 @@ exist.
 
 ***
 [**Tutorials**](tutorials.md) |
-[**API Reference**](../index.md#api-reference-docs)
+[**API Reference**](../api-reference.md)
 | Copyright &copy; elderains

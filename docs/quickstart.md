@@ -32,7 +32,7 @@ last_updated: "2026-11-19"
 # markdownlint-enable
 ---
 
-# SliceOrder API Quickstart
+# Quickstart
 
 <!-- vale Google.Acronyms = off -->
 ## Overview
@@ -159,7 +159,7 @@ If you see the list of stores from the service, you're ready
 to start using SliceOrder:
 
 [**Start a Tutorial**](/tutorials/tutorials.md) |
-[**API Reference**](index.md#api-reference-documentation)
+[**API Reference**](api-reference.md)
 
 ***
 

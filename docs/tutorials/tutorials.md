@@ -49,6 +49,7 @@ before you start your first tutorial.
 
 * [Create an order](add-an-order-tutorial.md)
 * [List all orders](get-all-orders-tutorial.md)
+* [List orders by store](get-orders-by-store-tutorial.md)
 * [Retrieve an order](get-an-order-by-id-tutorial.md)
 * [Update an order](edit-an-order-tutorial.md)
 * [Overwrite an order](overwrite-an-order-tutorial.md)

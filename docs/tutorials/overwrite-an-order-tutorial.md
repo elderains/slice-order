@@ -57,7 +57,7 @@ topic on the development system you'll use for this tutorial.
 you need to have the ID number if you don't already.
 To get an ID number, see the [List all orders tutorial](get-all-orders-tutorial.md).
 
-2. Overwrite an existing `order` resource by specifying
+1. Overwrite an existing `order` resource by specifying
 the order's `id` and providing new property values.
 
 Use the following `curl` command, substituting
@@ -66,52 +66,21 @@ your actual server URL for
 and `property` and `value` for the information
 you need to change:
 
-    ```bash
-    curl -X PUT http://{server_id}/orders/{id} \
-         -H "Content-Type: application/json" \
-        -d '{
-            "property1": "value1",
-            "property2": "value2"
-            }'
-    ```
+```bash
+curl -X PUT http://{server_id}/orders/{id} \
+        -H "Content-Type: application/json" \
+    -d '{
+        "property1": "value1",
+        "property2": "value2"
+        }'
+```
 
 **Example request:**
 
-    ```bash
-    curl -X PUT http://localhost:3000/orders/ord_000005 \
-     -H "Content-Type: application/json" \
-     -d '{
-        "id": "ord_000005",
-        "order_id": "ord_000005",
-        "status": "preparing",
-        "store_id": "st_105",
-        "type": "delivery",
-        "items": [
-            {
-            "sku": "pepperoni_classic",
-            "size": "large",
-            "qty": 2,
-            "toppings": [
-                "extra_cheese"
-            ],
-            "line_total": 24
-            }
-        ],
-        "subtotal": 24,
-        "delivery_fee": 2,
-        "total": 26,
-        "eta_minutes": 30,
-        "scheduled_for": "null",
-        "created_at": "2026-12-08T19:42:10Z"
-        }'
-    ```
-
-3. Review the response and confirm the correct properties
-were updated and nothing was omitted. In the example above,
-the address, delivery fee, and hours were updated.
-
-    ```json
-    {
+```bash
+curl -X PUT http://localhost:3000/orders/ord_000005 \
+    -H "Content-Type: application/json" \
+    -d '{
     "id": "ord_000005",
     "order_id": "ord_000005",
     "status": "preparing",
@@ -134,8 +103,39 @@ the address, delivery fee, and hours were updated.
     "eta_minutes": 30,
     "scheduled_for": "null",
     "created_at": "2026-12-08T19:42:10Z"
-        }
-    ```
+    }'
+```
+
+1. Review the response and confirm the correct properties
+were updated and nothing was omitted. In the example above,
+the address, delivery fee, and hours were updated.
+
+```json
+{
+"id": "ord_000005",
+"order_id": "ord_000005",
+"status": "preparing",
+"store_id": "st_105",
+"type": "delivery",
+"items": [
+    {
+    "sku": "pepperoni_classic",
+    "size": "large",
+    "qty": 2,
+    "toppings": [
+        "extra_cheese"
+    ],
+    "line_total": 24
+    }
+],
+"subtotal": 24,
+"delivery_fee": 2,
+"total": 26,
+"eta_minutes": 30,
+"scheduled_for": "null",
+"created_at": "2026-12-08T19:42:10Z"
+    }
+```
 
 ## Wrap-up and next steps
 
@@ -162,5 +162,5 @@ exist.
 
 ***
 [**Tutorials**](tutorials.md) |
-[**API Reference**](../index.md#api-reference-docs)
+[**API Reference**](../api-reference.md)
 | Copyright &copy; elderains
