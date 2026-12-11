@@ -3,7 +3,8 @@
 # vale off
 # tags used by just-the-docs theme
 layout: default
-nav_order: 3
+nav_order: 1
+parent: API Reference Documentation
 has_children: true
 has_toc: false
 # tags used by AI files
@@ -45,11 +46,37 @@ information about stores in the pizza business.
 Before you can create a `menu` or `order` resource in the service,
 you must create a `store` resource to assign to the `menu` or `order`.
 
-Learn more about the [menus](#store-resource) *(coming soon)* and [order](order.md) resources.
+Learn more about the `menu` *(coming soon)* and [order](order.md) resources.
+
+| Method | Endpoint | Description |
+| --- | --- | --- |
+| GET | `/stores` | List all stores |
+| POST | `/stores` | Create a store |
+| GET | `/stores/{id}` | List a specific store |
+| PATCH | `/stores/{id}` | Update a store |
+| PUT | `/stores/{id}` | Overwrite a store |
+| DELETE | `/stores/{id}` | Delete a store |
 
 ## Resource properties
 
-Example `store` resource
+| Property name | Type | Description |
+| ------------- | ----------- | ----------- |
+| `id` | number | The store's unique record ID |
+| `name` | string | The store name |
+| `address` | object | Object containing store address details |
+| `line1` | string | The store's street address |
+| `city` | string | The city where the store is located |
+| `state` | string | The state the store is located |
+| `zip` | number | The zip code where the store is located |
+| `order_types` | array | Array containing items `pickup` or `delivery` |
+| `delivery_fee` | number | Fee for `order_type`:`delivery` |
+| `hours` | object | Object containing store open and close times today |
+| `open` | string | Store's local opening time in 00:00 24-hour time format |
+| `closed` | string | Store's local closing time in 00:00 24-hour time format |
+| `timezone` | string | Store timezone |
+| `open_now` | boolean | Whether the store is currently open based on store local time |
+
+**Example `store` resource:**
 
 ```json
     {
@@ -74,23 +101,6 @@ Example `store` resource
       "open_now": true
     }
 ```
-
-| Property name | Type | Description |
-| ------------- | ----------- | ----------- |
-| `id` | number | The store's unique record ID |
-| `name` | string | The store name |
-| `address` | object | Object containing store address details |
-| `line1` | string | The store's street address |
-| `city` | string | The city where the store is located |
-| `state` | string | The state the store is located |
-| `zip` | number | The zip code where the store is located |
-| `order_types` | array | Array containing items `pickup` or `delivery` |
-| `delivery_fee` | number | Fee for `order_type`:`delivery` |
-| `hours` | object | Object containing store open and close times today |
-| `open` | string | Store's local opening time in 00:00 24-hour time format |
-| `closed` | string | Store's local closing time in 00:00 24-hour time format |
-| `timezone` | string | Store timezone |
-| `open_now` | boolean | Whether the store is currently open based on store local time |
 
 ## Read operations
 

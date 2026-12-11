@@ -3,7 +3,8 @@
 # vale off
 # tags used by just-the-docs theme
 layout: default
-nav_order: 4
+nav_order: 2
+parent: API Reference Documentation
 has_children: true
 has_toc: false
 # tags used by AI files
@@ -59,9 +60,38 @@ you must have an existing `store` resource to assign it to.
 
 Learn more about the [store](/store.md) resource.
 
+| Method | Endpoint | Description |
+| --- | --- | --- |
+| GET | `/orders` | List all orders |
+| POST | `/orders` | Create aa order |
+| GET | `/orders/{id}` | List a specific order |
+| PATCH | `/orders/{id}` | Update an order |
+| PUT | `/orders/{id}` | Overwrite an order |
+| DELETE | `/orders/{id}` | Delete an order |
+
 ## Resource properties
 
-Example `order` resource:
+| Property name | Type | Description |
+| ------------- | ----------- | ----------- |
+| `id` | number | The order's unique record ID |
+| `order_id` | number | The order's unique record ID |
+| `status` | string | Status of the order - `received`, `preparing`, or `out_for_delivery` |
+| `store_id` | string | Unique ID of a store (the store associated with the order) |
+| `type` | string | The order type - `delivery` or `pickup` |
+| `items` | object | Object containing order items |
+| `sku` | string | The pizza SKU |
+| `size` | string | Pizza size |
+| `qty` | number | Quantity of pizzas |
+| `toppings` | array | Toppings included on the pizza |
+| `line_total` | number | Cost for the order pre-tax and fees |
+| `subtotal` | number | Subtotal of the order |
+| `delivery_fee` | number | Fee for delivery (if applicable) |
+| `total` | number | Total cost of order with tax and fees |
+| `eta_minutes` | number | Estimated time of order arrival |
+| `scheduled_for` | number | If a scheduled order, the time for completion in 00:00 format |
+| `created_at` | string | Time and date of order creation in YYYY-MM-DDT:00:00:000 format |
+
+**Example `order` resource:**
 
 ```json
     {
@@ -87,26 +117,6 @@ Example `order` resource:
       "created_at": "2026-11-10T19:42:10Z"
     }
 ```
-
-| Property name | Type | Description |
-| ------------- | ----------- | ----------- |
-| `id` | number | The order's unique record ID |
-| `order_id` | number | The order's unique record ID |
-| `status` | string | Status of the order - `received`, `preparing`, or `out_for_delivery` |
-| `store_id` | string | Unique ID of a store (the store associated with the order) |
-| `type` | string | The order type - `delivery` or `pickup` |
-| `items` | object | Object containing order items |
-| `sku` | string | The pizza SKU |
-| `size` | string | Pizza size |
-| `qty` | number | Quantity of pizzas |
-| `toppings` | array | Toppings included on the pizza |
-| `line_total` | number | Cost for the order pre-tax and fees |
-| `subtotal` | number | Subtotal of the order |
-| `delivery_fee` | number | Fee for delivery (if applicable) |
-| `total` | number | Total cost of order with tax and fees |
-| `eta_minutes` | number | Estimated time of order arrival |
-| `scheduled_for` | number | If a scheduled order, the time for completion in 00:00 format |
-| `created_at` | string | Time and date of order creation in YYYY-MM-DDT:00:00:000 format |
 
 ## Read operations
 
