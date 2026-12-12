@@ -495,7 +495,7 @@
     {
       "id": "ord_2c7d90",
       "order_id": "ord_2c7d90",
-      "status": "preparing",
+      "status": "received",
       "store_id": "st_104",
       "type": "pickup",
       "items": [
@@ -520,7 +520,7 @@
     {
       "id": "ord_5e1a44",
       "order_id": "ord_5e1a44",
-      "status": "out_for_delivery",
+      "status": "complete",
       "store_id": "st_101",
       "type": "delivery",
       "items": [
@@ -537,7 +537,7 @@
       "subtotal": 14.5,
       "delivery_fee": 2,
       "total": 16.5,
-      "eta_minutes": 12,
+      "eta_minutes": "null",
       "scheduled_for": null,
       "created_at": "2026-11-10T19:20:44Z"
     },
