@@ -4,7 +4,7 @@
 # tags used by just-the-docs theme
 layout: default
 nav_order: 2
-parent: API Reference Documentation
+parent: API Reference
 has_children: true
 has_toc: false
 # tags used by AI files
@@ -75,7 +75,7 @@ Learn more about the [store](/store.md) resource.
 | ------------- | ----------- | ----------- |
 | `id` | number | The order's unique record ID |
 | `order_id` | number | The order's unique record ID |
-| `status` | string | Status of the order - `received`, `preparing`, or `out_for_delivery` |
+| `status` | string | Status of the order - `received`, `preparing`, `ready_for_pickup`, or `out_for_delivery` |
 | `store_id` | string | Unique ID of a store (the store associated with the order) |
 | `type` | string | The order type - `delivery` or `pickup` |
 | `items` | object | Object containing order items |
@@ -91,7 +91,17 @@ Learn more about the [store](/store.md) resource.
 | `scheduled_for` | number | If a scheduled order, the time for completion in 00:00 format |
 | `created_at` | string | Time and date of order creation in YYYY-MM-DDT:00:00:000 format |
 
-**Example `order` resource:**
+## Query parameters
+
+Filter `/orders` by URL query parameters:
+
+| Parameter name | Parameter value | Example |
+| ------------- | ----------- | ----------- |
+| `store_id` | {store_id} | `/orders?store_id=st_104` |
+| `type` | `pickup` or `delivery` | `/orders?type=delivery` |
+| `status` | `out_for_delivery` or `ready_for_pickup` or `preparing` | `/orders?status=ready_for_pickup` |
+
+## Example `order` resource
 
 ```json
     {

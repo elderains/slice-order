@@ -4,9 +4,9 @@
 # tags used by just-the-docs theme
 layout: default
 parent: store tutorials
-nav_order: 3
+nav_order: 4
 # tags used by AI files
-description: Get a store by ID
+description: Get a Store by ID
 topic_type: tutorial
 tags:
     - api

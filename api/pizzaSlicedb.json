@@ -40,7 +40,7 @@
         "close": "22:00"
       },
       "timezone": "America/Los_Angeles",
-      "open_now": true
+      "open_now": "false"
     },
     {
       "id": "st_103",
@@ -81,7 +81,7 @@
         "close": "22:00"
       },
       "timezone": "America/Los_Angeles",
-      "open_now": true
+      "open_now": "false"
     },
     {
       "id": "st_105",
@@ -134,17 +134,14 @@
         "state": "WA",
         "zip": "98104"
       },
-      "order_types": [
-        "pickup",
-        "delivery"
-      ],
+      "order_types": "delivery",
       "delivery_fee": 2,
       "hours": {
         "open": "09:00",
         "close": "22:00"
       },
       "timezone": "America/Los_Angeles",
-      "open_now": true
+      "open_now": "true"
     },
     {
       "id": "st_108",
