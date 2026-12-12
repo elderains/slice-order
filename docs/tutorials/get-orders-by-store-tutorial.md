@@ -136,7 +136,7 @@ If you got stuck, refer to the **Troubleshooting** section below.
 
 - [**Add your first order >**](add-an-order-tutorial.md)
 
-- [**Update an order tutorial >**](edit-a-order-tutorial.md)
+- [**Update an order tutorial >**](edit-an-order-tutorial.md)
 
 ## Troubleshooting
 

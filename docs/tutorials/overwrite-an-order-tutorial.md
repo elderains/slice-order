@@ -4,7 +4,7 @@
 # tags used by just-the-docs theme
 layout: default
 parent: order tutorials
-nav_order: 6
+nav_order: 7
 # tags used by AI files
 description: PUT an order
 topic_type: tutorial
@@ -63,15 +63,14 @@ the order's `id` and providing new property values.
 Use the following `curl` command, substituting
 your actual server URL for
 `{server_url}`, the order `id` for `{id}`,
-and `property` and `value` for the information
+and include the updated properties and values
 you need to change:
 
 ```bash
 curl -X PUT http://{server_id}/orders/{id} \
         -H "Content-Type: application/json" \
     -d '{
-        "property1": "value1",
-        "property2": "value2"
+        # include updated properties and values; use example below as reference
         }'
 ```
 

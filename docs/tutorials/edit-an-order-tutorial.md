@@ -60,25 +60,25 @@ your actual server URL for
 and `property` and `value` for the information
 you need to change:
 
-    ```bash
+```bash
     curl -X PATCH http://{server_id}/orders/{id} \
          -H "Content-Type: application/json" \
         -d '{"property": "value"}'
-    ```
+```
 
 **Example request:**
 
-    ```bash
+```bash
     curl -X PATCH http://localhost:3000/orders/ord_000005 \
          -H "Content-Type: application/json" \
          -d '{"items": {"toppings":"pepperoni"}}'
-    ```
+```
 
-3. Review the response and confirm the correct properties
+1. Review the response and confirm the correct properties
 were updated. In the example above, the response body
 would reflect a `toppings` value of `pepperoni`.
 
-    ```json
+```json
     {
     "id": "ord_000005",
       "order_id": "ord_000005",
@@ -103,7 +103,7 @@ would reflect a `toppings` value of `pepperoni`.
       "scheduled_for": null,
       "created_at": "2026-12-06T19:42:10Z"
     }
-    ```
+```
 
 ## Wrap-up and next steps
 

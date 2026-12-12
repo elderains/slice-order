@@ -81,7 +81,7 @@ Great job &mdash; you deleted an `order` by
 sending a `DELETE` request.
 
 In the future, if you'd like to make changes to an
-order, see the **[Update an order tutorial](edit-a-order-tutorial.md)**.
+order, see the **[Update an order tutorial](edit-an-order-tutorial.md)**.
 
 If you encountered an error, refer to the
 **Troubleshooting** section below.
