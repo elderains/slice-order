@@ -38,6 +38,10 @@ before you start your first tutorial.
 
 * [Create a store](add-a-store-tutorial.md)
 * [List all stores](get-all-stores-tutorial.md)
+* [Find Stores by zip code](get-a-store-near-me-tutorial.md)
+* [Find a nearby story that will deliver now](get-an-open-store-for-delivery-tutorial.md)
+* [Find stores offering delivery](get-delivery-stores-tutorial.md)
+* [Retrieve a list of Stores open now](get-open-stores-tutorial.md)
 * [Retrieve a store](get-a-store-by-id-tutorial.md)
 * [Update a store](edit-a-store-tutorial.md)
 * [Overwrite a store](overwrite-a-store-tutorial.md)

@@ -40,6 +40,10 @@ before you start your first tutorial.
 
 * [Create a store](add-a-store-tutorial.md)
 * [List all stores](get-all-stores-tutorial.md)
+* [Find Stores by zip code](get-a-store-near-me-tutorial.md)
+* [Find a nearby story that will deliver now](get-an-open-store-for-delivery-tutorial.md)
+* [Find stores offering delivery](get-delivery-stores-tutorial.md)
+* [Retrieve a list of Stores open now](get-open-stores-tutorial.md)
 * [Retrieve a store](get-a-store-by-id-tutorial.md)
 * [Update a store](edit-a-store-tutorial.md)
 * [Overwrite a store](overwrite-a-store-tutorial.md)
@@ -49,8 +53,9 @@ before you start your first tutorial.
 
 * [Create an order](add-an-order-tutorial.md)
 * [List all orders](get-all-orders-tutorial.md)
-* [List orders by store](get-orders-by-store-tutorial.md)
 * [Retrieve an order](get-an-order-by-id-tutorial.md)
+* [List Orders by Store ID](get-orders-by-store-tutorial.md)
 * [Update an order](edit-an-order-tutorial.md)
+* [List Orders by status](get-an-order-by-status-tutorial.md)
 * [Overwrite an order](overwrite-an-order-tutorial.md)
 * [Delete an order](delete-an-order-tutorial.md)
