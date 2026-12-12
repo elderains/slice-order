@@ -7,7 +7,7 @@ nav_order: 3
 has_children: true
 has_toc: false
 # tags used by AI files
-description: API Reference Documentation
+description: API Reference
 topic_type: reference
 tags: 
     - api

@@ -4,7 +4,7 @@
 # tags used by just-the-docs theme
 layout: default
 nav_order: 1
-parent: API Reference Documentation
+parent: API Reference
 has_children: true
 has_toc: false
 # tags used by AI files
@@ -75,6 +75,16 @@ Learn more about the `menu` *(coming soon)* and [order](order.md) resources.
 | `closed` | string | Store's local closing time in 00:00 24-hour time format |
 | `timezone` | string | Store timezone |
 | `open_now` | boolean | Whether the store is currently open based on store local time |
+
+## Query parameters
+
+Filter `/orders` by URL query parameters:
+
+| Parameter name | Parameter value | Example |
+| ------------- | ----------- | ----------- |
+| `open_now` | `true` or `false` | `/orders?open_now=true` |
+| `zip` | {zip code} | `/orders?address.zip=98104` |
+| `order_types` | `delivery` or `pickup` | `/orders?order_type=delivery` |
 
 **Example `store` resource:**
 

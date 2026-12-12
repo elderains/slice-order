@@ -4,7 +4,7 @@
 # tags used by just-the-docs theme
 layout: default
 parent: order tutorials
-nav_order: 10
+nav_order: 4
 # tags used by AI files
 description: List orders by store
 topic_type: tutorial
@@ -25,7 +25,7 @@ last_updated: "2026-12-11"
 # vale  on
 # markdownlint-enable
 ---
-# List orders by store ID
+# List Orders by Store ID
 
 <!-- vale Google.Acronyms = off -->
 SliceOrder is a REST API for pizza franchises
@@ -65,12 +65,12 @@ your actual server URL for
 for `{store_id}`:
 
     ```bash
-    curl {server_url}/orders/?store_id={store_id}
+    curl {server_url}/orders?store_id={store_id}
     ```
 
 The response should be a list of `orders`
 associated with the store ID specified in the
-request. In this case, the store with ID `st_104`:
+request. In this example, the store with ID `st_104`:
 
 ```json
   {
