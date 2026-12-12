@@ -3,7 +3,7 @@
 # vale off
 # tags used by just-the-docs theme
 layout: default
-nav_order: 2
+nav_order: 3
 parent: API Reference
 has_children: true
 has_toc: false
@@ -75,7 +75,7 @@ Learn more about the [store](/store.md) resource.
 | ------------- | ----------- | ----------- |
 | `id` | number | The order's unique record ID |
 | `order_id` | number | The order's unique record ID |
-| `status` | string | Status of the order - `received`, `preparing`, `ready_for_pickup`, or `out_for_delivery` |
+| `status` | string | Status of the order - `received`, `preparing`, `ready_for_pickup`, `out_for_delivery`, or `complete` |
 | `store_id` | string | Unique ID of a store (the store associated with the order) |
 | `type` | string | The order type - `delivery` or `pickup` |
 | `items` | object | Object containing order items |
