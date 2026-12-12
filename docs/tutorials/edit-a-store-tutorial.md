@@ -59,25 +59,25 @@ your actual server URL for
 and `property` and `value` for the information
 you need to change:
 
-    ```bash
+```bash
     curl -X PATCH http://{server_id}/stores/{id} \
          -H "Content-Type: application/json" \
         -d '{"property": "value"}'
-    ```
+```
 
 **Example request:**
 
-    ```bash
+```bash
     curl -X PATCH http://localhost:3000/stores/st_107 \
          -H "Content-Type: application/json" \
          -d '{"hours": {"open":"09:00"}}'
-    ```
+```
 
-3. Review the response and confirm the correct properties
+1. Review the response and confirm the correct properties
 were updated. In the example above, the response body
 would reflect an `open` value of `09:00`.
 
-    ```json
+```json
     {
     "id": "st_107",
     "name": "SliceOrder Downtown II",
@@ -100,7 +100,7 @@ would reflect an `open` value of `09:00`.
     "open_now": true,
     "state": "WA"
     }
-    ```
+```
 
 ## Wrap-up and next steps
 

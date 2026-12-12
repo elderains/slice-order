@@ -52,7 +52,7 @@ using the `PUT` method.
 Make sure you've completed the [Quickstart guide](../quickstart.md)
 topic on the development system you'll use for this tutorial.
 
-## Step 1: PUT or replace a store's information
+## Step 1: Replace a store's information
 
 1. Before you attempt the request for the store info
 you need to have the ID number if you don't already.
@@ -64,15 +64,14 @@ the store's `id` and providing new property values.
 Use the following `curl` command, substituting
 your actual server URL for
 `{server_url}`, the store `id` for `{id}`,
-and `property` and `value` for the information
+and include the updated properties and values
 you need to change:
 
    ```bash
    curl -X PUT http://{server_id}/stores/{id} \
            -H "Content-Type: application/json" \
        -d '{
-           "property1": "value1",
-           "property2": "value2"
+           # include updated properties and values; use example below as reference
            }'
    ```
 

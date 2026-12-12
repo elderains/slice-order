@@ -57,7 +57,7 @@ topic on the development system you'll use for this tutorial.
 2. Request a store(s)
 with the following `curl` command, substituting
 your actual server URL for
-`{server_url}` and your zip code for {zip}:
+`{server_url}` and your zip code for `{zip}`:
 
 ```bash
    curl "http://{server_url}/stores?zip={zip}&order_types=delivery&open_now=true"
@@ -88,7 +88,7 @@ the zip is `98104`:
       "close": "22:00"
     },
     "timezone": "America/Los_Angeles",
-    "open_now": "false"
+    "open_now": "true"
   }
 
   ```
@@ -96,7 +96,7 @@ the zip is `98104`:
 ## Wrap-up and next steps
 
 Nicely done &mdash; you retrieved a list of
-stores offerivy delivery using the  `GET` method.
+nearby, open stores offering delivery using the  `GET` method.
 
 If you got stuck, refer to the **Troubleshooting** section below.
 
