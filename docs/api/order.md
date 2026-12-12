@@ -75,7 +75,7 @@ Learn more about the [store](/store.md) resource.
 | ------------- | ----------- | ----------- |
 | `id` | number | The order's unique record ID |
 | `order_id` | number | The order's unique record ID |
-| `status` | string | Status of the order - `received`, `preparing`, `ready_for_pickup`, `out_for_delivery`, or `complete` |
+| `status` | string | Status of the order - `received`, `preparing`, `ready_for_pickup`, `out_for_delivery`, or `delivered` |
 | `store_id` | string | Unique ID of a store (the store associated with the order) |
 | `type` | string | The order type - `delivery` or `pickup` |
 | `items` | object | Object containing order items |
@@ -99,7 +99,7 @@ Filter `/orders` by URL query parameters:
 | ------------- | ----------- | ----------- |
 | `store_id` | {store_id} | `/orders?store_id=st_104` |
 | `type` | `pickup` or `delivery` | `/orders?type=delivery` |
-| `status` | `received`, `out_for_delivery`, `ready_for_pickup`, `preparing`, or `complete` | `/orders?status=ready_for_pickup` |
+| `status` | `received`, `out_for_delivery`, `ready_for_pickup`, `preparing`, or `delivered` | `/orders?status=ready_for_pickup` |
 
 ## Example `order` resource
 
