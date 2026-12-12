@@ -4,7 +4,7 @@
 # tags used by just-the-docs theme
 layout: default
 parent: order tutorials
-nav_order: 5
+nav_order: 7
 # tags used by AI files
 description: List orders according to status
 topic_type: tutorial
@@ -63,8 +63,8 @@ topic on the development system you'll use for this tutorial.
 with the following `curl` command, substituting
 your actual server URL for
 `{server_url}` and the {status} for an eligible
-value see the [`order` API reference](../api/order.md#resource-properties)
-for a list of properties and values:
+value. See the [`order` API reference](../api/order.md#resource-properties)
+for a list of properties and values.
 
     ```bash
     curl http://{server_url}/orders?status={status_value}
