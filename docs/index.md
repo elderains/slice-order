@@ -57,7 +57,7 @@ Looking for more information? Learn more here:
 
 * [Quickstart guide](quickstart.md)
 * [Tutorials](/tutorials/tutorials.md)
-* [API Reference](#api-reference-documentation)
+* [API Reference](api-reference.md)
 
 ## Tutorials
 
