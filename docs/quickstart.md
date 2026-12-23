@@ -35,18 +35,9 @@ last_updated: "2026-11-19"
 # Quickstart
 
 <!-- vale Google.Acronyms = off -->
-## Overview
-
-SliceOrder is a REST API that manages orders for a pizza
-franchise.
-
-Features include:
-
-* store and address lookup
-* create orders and order lookup
-* menu management by store
-* topping management
-* webhook events to notify store of order status changes
+Get started with the SliceOrder API by setting up a
+local server and retrieving information from the
+database.
 
 ## Prerequisites
 
@@ -72,34 +63,47 @@ obtained when you forked this repo).
 
 ## Test your development system
 
-To test your development system:
+1. Create and checkout a test branch of your fork of the `slice-order` repository. Then, start the server.
+  
+    a. `cd` to your Github repository workspace.
 
-1. Create and checkout a test branch of your fork of the `slice-order` repository.
+    b. Change to the `slice-order` directory:
 
-    ```shell
-    cd <your GitHub repository workspace>
-    ls
+     ```bash
     cd slice-order
-    ## create a new branch
+    ```
+
+    c. Create a new branch called `tutorial-test`:
+
+    ```bash
     git checkout -b tutorial-test
+    ```
+
+     d. Change to the `api` directory:
+
+    ```bash
     cd api
+    ```
+
+    e. Start the server:
+
+    ```bash
     json-server -w pizzaSlicedb.json
     ```
 
-    If you installed the software correctly, you should see
-    the service start and display the URL of the service: `http://localhost:3000`.
+    If you installed the software correctly, you should see the service start and display the URL of the
+    service: `http://localhost:3000`.
 
 2. Make a test call to the service.
 
-    ```shell
-    curl http://localhost:3000/stores
-    ```
+   ```bash
+   curl http://localhost:3000/stores
+   ```
+  
+3. If the service is running correctly, you should see a list of stores in the app, like in this example:
 
-3. If the service is running correctly, you should see a list of stores in the app,
-    such as in this example.
-
-```json
-{
+  ```json
+  {
     "id": "st_101",
     "name": "SliceOrder Capitol Hill",
     "address": {
@@ -148,10 +152,10 @@ To test your development system:
 If you received an error, one of the following common causes
 is likely:
 
-1. A typo in a command.
-2. You aren't in the correct directory.
-3. A required software component didn't install correctly.
-4. A required software component isn't up to date.
+* A typo in a command.
+* You aren't in the correct directory.
+* A required software component didn't install correctly.
+* A required software component isn't up to date.
 
 ### Success
 
