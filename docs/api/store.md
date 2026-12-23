@@ -83,7 +83,7 @@ Filter `/stores` by URL query parameters:
 | Parameter name | Parameter value | Example |
 | ------------- | ----------- | ----------- |
 | `open_now` | `true` or `false` | `/stores?open_now=true` |
-| `zip` | {zip code} | `/stores?address.zip=98104` |
+| `zip` | zip code | `/stores?address.zip=98104` |
 | `order_types` | `delivery` or `pickup` | `/stores?order_type=delivery` |
 
 **Example `store` resource:**
@@ -111,20 +111,3 @@ Filter `/stores` by URL query parameters:
       "open_now": true
     }
 ```
-
-## Read operations
-
-* [List all stores](get-stores.md)
-* [Retrieve a store](get-store-by-id.md)
-
-## Create operations
-
-* [Create a store](add-store.md)
-
-## Edit operations
-
-* [Update a store](edit-store.md)
-
-## Delete operations
-
-* [Delete a store](delete-store.md)

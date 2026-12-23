@@ -49,8 +49,6 @@ Wondering where to begin? [Look up a store using the SliceOrder Quickstart guide
 
 ## Tutorials
 
-Learn how to do common tasks with SliceOrder.
-
 Before you start a tutorial, you must complete
 the [Quickstart guide](quickstart.md).
 You only have to do this one time per development system.
