@@ -56,7 +56,7 @@ topic on the development system you'll use for this tutorial.
 2. Request a list of stores
 with the following `curl` command, substituting
 your actual server URL for
-`{server_url}` and a zip code for {zip}:
+`{server_url}` and a zip code for `{zip}`:
 
     ```bash
     curl {server_url}/stores/?address.zip={zip}
@@ -118,7 +118,7 @@ If you got stuck, refer to the **Troubleshooting** section below.
 
 ### Related topics
 
-- [**Find an open store for delivery >**](get-open-store-for-delivery-tutorial.md)
+- [**Find an open store for delivery >**](get-an-open-store-for-delivery-tutorial.md)
 
 - [**Store API reference >**](../api/store.md)
 

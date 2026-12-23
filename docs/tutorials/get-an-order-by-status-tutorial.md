@@ -62,9 +62,9 @@ topic on the development system you'll use for this tutorial.
 2. Request a list of orders
 with the following `curl` command, substituting
 your actual server URL for
-`{server_url}` and the `{status}` for an eligible
+`{server_url}` and the `{status_value}` for a
 value. See the [`order` API reference](../api/order.md#resource-properties)
-for a list of properties and values.
+for a list of eligible values.
 
     ```bash
     curl http://{server_url}/orders?status={status_value}

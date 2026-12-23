@@ -49,7 +49,7 @@ topic on the development system you'll use for this tutorial.
 
 1. Make sure your local service is running, or start it by using this command, if it's not.
 
-    ```shell
+    ```bash
     cd <your-github-workspace>/slice-order/api
     json-server -w pizzaSlicedb.json
     ```
@@ -59,9 +59,9 @@ with the following `curl` command, substituting
 your actual server URL for
 `{server_url}` and your zip code for `{zip}`:
 
-```bash
+    ```bash
    curl "http://{server_url}/stores?zip={zip}&order_types=delivery&open_now=true"
-```
+    ```
 
 If the request succeeds (i.e. there was a
 match to all your parameters), the response

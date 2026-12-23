@@ -78,13 +78,13 @@ Learn more about the `menu` *(coming soon)* and [order](order.md) resources.
 
 ## Query parameters
 
-Filter `/orders` by URL query parameters:
+Filter `/stores` by URL query parameters:
 
 | Parameter name | Parameter value | Example |
 | ------------- | ----------- | ----------- |
-| `open_now` | `true` or `false` | `/orders?open_now=true` |
-| `zip` | {zip code} | `/orders?address.zip=98104` |
-| `order_types` | `delivery` or `pickup` | `/orders?order_type=delivery` |
+| `open_now` | `true` or `false` | `/stores?open_now=true` |
+| `zip` | {zip code} | `/stores?address.zip=98104` |
+| `order_types` | `delivery` or `pickup` | `/stores?order_type=delivery` |
 
 **Example `store` resource:**
 
