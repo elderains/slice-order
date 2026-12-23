@@ -53,7 +53,7 @@ To complete the tutorials in this section, you need the following:
 * A [GitHub account](https://github.com).
 * A clone of the `slice-order` repo: [https://github.com/elderains/slice-order/](https://github.com/elderains/slice-order/)
 * A current copy of the database (`api/pizzSlicedb.json`,
-obtained when you forked this repo).
+obtained when you cloned this repo).
 * Version 0.17.4 of [json-server](https://www.npmjs.com/package/json-server/v/0.17.4).
 * A **terminal to run curl** or the **[Postman desktop app](https://www.postman.com/downloads/)**.
         Because you run the **SliceOrder** on your development system with an `http://localhost`
@@ -63,7 +63,7 @@ obtained when you forked this repo).
 
 ## Test your development system
 
-1. Create and checkout a test branch of your fork of the `slice-order` repository. Then, start the server.
+1. Create and checkout a test branch of your clone of the `slice-order` repository. Then, start the server.
   
     a. `cd` to your Github repository workspace.
 

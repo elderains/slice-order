@@ -63,7 +63,7 @@ Learn more about the [store](/store.md) resource.
 | Method | Endpoint | Description |
 | --- | --- | --- |
 | GET | `/orders` | List all orders |
-| POST | `/orders` | Create aa order |
+| POST | `/orders` | Create an order |
 | GET | `/orders/{id}` | List a specific order |
 | PATCH | `/orders/{id}` | Update an order |
 | PUT | `/orders/{id}` | Overwrite an order |
@@ -97,7 +97,7 @@ Filter `/orders` by URL query parameters:
 
 | Parameter name | Parameter value | Example |
 | ------------- | ----------- | ----------- |
-| `store_id` | {store_id} | `/orders?store_id=st_104` |
+| `store_id` | store_id | `/orders?store_id=st_104` |
 | `type` | `pickup` or `delivery` | `/orders?type=delivery` |
 | `status` | `received`, `out_for_delivery`, `ready_for_pickup`, `preparing`, or `delivered` | `/orders?status=ready_for_pickup` |
 
@@ -127,20 +127,3 @@ Filter `/orders` by URL query parameters:
       "created_at": "2026-11-10T19:42:10Z"
     }
 ```
-
-## Read operations
-
-* [List all orders](get-orders.md)
-* [Retrieve an order](get-order-by-id.md)
-
-## Create operations
-
-* [Create an order](add-order.md)
-
-## Edit operations
-
-* [Update an order](edit-order.md)
-
-## Delete operations
-
-* [Delete an order](delete-order.md)
