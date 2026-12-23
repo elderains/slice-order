@@ -56,8 +56,6 @@ To complete the tutorials in this section, you need the following:
 obtained when you cloned this repo).
 * Version 0.17.4 of [json-server](https://www.npmjs.com/package/json-server/v/0.17.4).
 * A **terminal to run curl** or the **[Postman desktop app](https://www.postman.com/downloads/)**.
-        Because you run the **SliceOrder** on your development system with an `http://localhost`
-        host name, the web-version of Postman can't perform the exercises.
 
 <!-- vale Google.Acronyms = YES -->
 
@@ -94,7 +92,7 @@ obtained when you cloned this repo).
     If you installed the software correctly, you should see the service start and display the URL of the
     service: `http://localhost:3000`.
 
-2. Make a test call to the service.
+2. Make a test call to the service:
 
    ```bash
    curl http://localhost:3000/stores
